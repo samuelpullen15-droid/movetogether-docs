@@ -116,6 +116,7 @@ Internal work (tests, tooling, refactors) is left out.
 
 ### Competitions
 
+- **Move Bingo**: work continued (4 changes). Not available yet; don't tell members it exists.
 - **Pacts**: work continued (11 changes). Not available yet; don't tell members it exists.
 - **Competition type picker**
   - On Android, choosing a competition type when creating one is now an illustrated "What kind of competition?" carousel with a Continue button. *(Waiting for the next app release, 2026-12-15)*
@@ -126,7 +127,6 @@ Internal work (tests, tooling, refactors) is left out.
   - On Android, the competition leaderboard shows gold, silver and bronze medals, highlights your own row, adds a How scoring works sheet and an All time/Today menu. *(Live, 2026-12-01)*
   - On levelled leaderboards, members who hit the 150% cap every day so far now see their real average, marked "past 150%", instead of a flat 150%. *(Live, 2026-11-30)*
 - **Last One Standing**: work continued (2 changes). Not available yet; don't tell members it exists.
-- **Move Bingo**: work continued (3 changes). Not available yet; don't tell members it exists.
 - **Discover**
   - On Compete, the Step Goals row is now called Discover and lists every upcoming official goal, including exercise and workout ones, soonest start first. *(Live, 2026-12-05)*
   - Discover has a chip row (All, Steps, Exercise, Workouts, Move) that filters every section, and creating a competition opens on the chosen metric. *(Live, 2026-12-05)*
@@ -426,11 +426,9 @@ Internal work (tests, tooling, refactors) is left out.
   - You can now open Mo's Lab from your own row on a competition board, from Data Sources, and by tapping the ring caption when it shows a warning. *(Live, 2026-11-15)*
   - Under any Mo's Lab report that did not end in a fix, an Ask a person to look button lets you ask a person to review it. *(Live, 2026-11-15)*
   - Mo's Lab has new endings that point you to Health Connect or Apple Health access, or tell you when your tracker is behind. *(Live, 2026-11-15)*
-- **Smaller fixes and polish** (38)
+- **Smaller fixes and polish** (36)
   - *Waiting for the next app release:*
     - On Home, the ring source row now spans the full rings card with the arrow at the right edge, and the Apple Health line reads "Move from Apple Health · iPhone and workouts".
-    - On iPhone, more of each day's activity reaches MoveTogether before midnight with the app closed, so standings, Move Bingo and Last One Standing show a fuller day.
-    - On Android, a daily late-evening sync runs around 11:30 pm local time, so the day's last activity reaches standings, Move Bingo and Last One Standing without opening the app.
   - *Live:*
     - A day's workout card in the friends feed and competition feed now updates when the workout's minutes grow, not only when the workout count rises.
     - On iPhone, workouts saved in Health now reach the app right away in the background instead of up to an hour later.
@@ -583,7 +581,7 @@ Internal work (tests, tooling, refactors) is left out.
 - **Subscription**
   - On Android, Settings now opens with a Subscription section showing your plan and its renewal or end date, and the Subscription screen puts your plan first. *(Live, 2026-11-16)*
   - On iPhone, Settings now opens with a Subscription section showing your plan and its renewal or end date, and a separate Upgrade to Pro row. *(Live, 2026-11-16)*
-- **Smaller fixes and polish** (23)
+- **Smaller fixes and polish** (22)
   - *Waiting for the next app release:*
     - On iPhone, cards in dark mode now follow the system Increase Contrast setting.
   - *Live:*
@@ -605,7 +603,6 @@ Internal work (tests, tooling, refactors) is left out.
     - Data export now shows a try-again message instead of delivering an incomplete file when part of your data can't be read.
     - Weekly recap emails and notifications now reach members on Sunday evening instead of stopping partway through.
     - On Android, when an avatar or profile cover photo isn't approved, the app now shows the reason given instead of always saying the photo broke the guidelines.
-    - Ordinary usernames such as peacock or Dickson are no longer refused as inappropriate at signup or in Change Username.
     - On iPhone, after you read a support ticket reply, the badge and "Support replied" banner clear for that ticket instead of staying.
     - On iPhone, closing the Sign in with Apple sheet no longer shows an error, and Daily Goals shows dashes until your goals have loaded.
     - On iPhone, failed actions such as profile edits, sign-in or leaving a competition show a friendly message instead of raw server text.
@@ -634,9 +631,9 @@ Internal work (tests, tooling, refactors) is left out.
 - **Competition invites**: The invite link page on the website now shows the invite code with a Copy button and explains how to join the competition. *(Live, 2026-12-02)*
 - **Challenge guides**: The website has a new Guides section with answer pages on topics such as step challenges across different trackers, family step challenges and workplace step challenges. *(Live, 2026-11-23)*
 - **MoveTogether Wrapped**: work continued (1 change). Not available yet; don't tell members it exists.
-- **Web sign-up**: After web sign-up on a computer, the welcome page shows a QR code for each app store and a link to your account on the web. *(Live, 2026-11-15)*
-- **Smaller fixes and polish** (11)
+- **Smaller fixes and polish** (12)
   - *Live:*
+    - The past-events badge carousel on the Challenges page now keeps the active badge centred, and the counter matches the centred badge, including the first and last badges.
     - The website homepage now changes its top photo and headline with the season, with winter and New Year looks, and the scrolling rings over it are removed.
     - iPhone Safari now shows an Open or Get banner for the MoveTogether app at the top of the public marketing pages.
     - The blog page shows larger card titles with looser line spacing, making headlines easier to read.
@@ -651,9 +648,6 @@ Internal work (tests, tooling, refactors) is left out.
 
 ### Other
 
-- **What's New**
-  - The 2.4.0 update shows a What's New screen introducing Last One Standing, Move Bingo and, where enabled, Pacts, plus the illustrated competition picker. *(Waiting for the next app release, 2026-12-15)*
-  - The What's New page for 2.3 now lists every change in that release and appears again in 2.3.2 for members who already saw it. *(Live, 2026-11-25)*
 - **Badges**
   - The Badges screen shows each section as list rows, collapsed to the three most relevant badges, with See all to open the full list. *(Live, 2026-12-04)*
   - The Badges screen shows an "N of M unlocked" header, progress on locked badges, a Yours / All players switch, and a new Activity group for steps and ring badges. *(Live, 2026-11-29)*
@@ -664,11 +658,12 @@ Internal work (tests, tooling, refactors) is left out.
 - **MoveTogether Wrapped**: work continued (13 changes). Not available yet; don't tell members it exists.
 - **Community poll**: A poll from the MoveTogether team can appear on Home above the Challenges board, where members vote once, can change their vote until it closes, and can add comments. *(Live, 2026-11-29)*
 - **Bottom sheets**: On Android, sheets such as comments, team members and join by code now float at a partial height and go edge to edge when expanded, like on iPhone. *(Live, 2026-11-27)*
+- **What's New**: The What's New page for 2.3 now lists every change in that release and appears again in 2.3.2 for members who already saw it. *(Live, 2026-11-25)*
 - **Home screen**: On Android, the Home screen now matches iPhone, with a ring-colored background, pull to refresh, an inline retry banner and a Manage Mo alerts sheet. *(Live, 2026-11-25)*
 - **Support chat**: Messages you send in support chat are delivered only once, and unsent messages are kept for the next time you open the app, even after the app is closed. *(Live, 2026-11-22)*
 - **App banner**: When the app can't reach MoveTogether, a dismissible notice appears in the Home status banner and clears itself once it reconnects; the full-screen maintenance wall only appears for declared maintenance. *(Live, 2026-11-22)*
 - **Service status banner**: A small banner appears on the website and in both apps while the status page reports a problem, and it clears by itself when the problem is resolved. *(Live, 2026-11-16)*
-- **Smaller fixes and polish** (66)
+- **Smaller fixes and polish** (65)
   - *Waiting for the next app release:*
     - On iPhone, large action buttons across the app become full-width, slimmer capsule-shaped buttons.
     - On Android, the paywall now shows its headline font right away instead of briefly drawing it in the system font on the first opens.
@@ -718,7 +713,6 @@ Internal work (tests, tooling, refactors) is left out.
     - On Android, the Pro upgrade sheet now looks like iPhone's, with a new background, a crown and a close button.
     - On Android, the wording across the app now matches the iPhone app word for word in English, German, Spanish and French.
     - On Android, fonts, cards, primary buttons, avatars and tab backgrounds are updated to match the look of the iPhone app.
-    - On iPhone, text in the Advent calendar, Settings and Wrapped is no longer cut off at accessibility text sizes.
     - On iPhone, text on the main screens and on friend profiles is no longer cut off at accessibility text sizes.
     - On Android, the app uses MoveTogether brand colours, Coach Mo buttons use icons instead of emoji, and the Morning Brief screen is translated into German, Spanish and French.
     - On iPhone, text in leaderboards, Movecoins, Settings, share cards and streak screens is no longer cut off at accessibility text sizes.

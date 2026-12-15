@@ -28,15 +28,6 @@
    "doc_title": "",
    "summary": "Mo's Lab has new endings that point you to Health Connect or Apple Health access, or tell you when your tracker is behind."
   },
-  "4384": {
-   "include": true,
-   "area": "Website",
-   "feature": "Web sign-up",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "After web sign-up on a computer, the welcome page shows a QR code for each app store and a link to your account on the web."
-  },
   "4387": {
    "include": true,
    "area": "Coach Mo",
@@ -2364,8 +2355,7 @@
    "feature": "Text wrapping",
    "trivial": true,
    "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, text in the Advent calendar, Settings and Wrapped is no longer cut off at accessibility text sizes."
+   "held_for": "MoveTogether Wrapped"
   },
   "4863": {
    "include": true,
@@ -5661,6 +5651,13 @@
    "doc_title": "",
    "summary": "On Android, choosing a competition type when creating one is now an illustrated \"What kind of competition?\" carousel with a Continue button."
   },
+  "5576": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Move Bingo",
+   "trivial": false,
+   "how_to": true
+  },
   "5577": {
    "include": false
   },
@@ -5761,8 +5758,7 @@
    "feature": "What's New",
    "trivial": false,
    "how_to": false,
-   "doc_title": "",
-   "summary": "The 2.4.0 update shows a What's New screen introducing Last One Standing, Move Bingo and, where enabled, Pacts, plus the illustrated competition picker."
+   "held_for": "Last One Standing"
   },
   "5608": {
    "include": false
@@ -5773,8 +5769,7 @@
    "feature": "Activity sync",
    "trivial": true,
    "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, more of each day's activity reaches MoveTogether before midnight with the app closed, so standings, Move Bingo and Last One Standing show a fuller day."
+   "held_for": "Last One Standing"
   },
   "5610": {
    "include": true,
@@ -5796,8 +5791,7 @@
    "feature": "Activity sync",
    "trivial": true,
    "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, a daily late-evening sync runs around 11:30 pm local time, so the day's last activity reaches standings, Move Bingo and Last One Standing without opening the app."
+   "held_for": "Last One Standing"
   },
   "5614": {
    "include": false
@@ -5834,6 +5828,18 @@
    "how_to": false,
    "doc_title": "",
    "summary": "The website homepage now changes its top photo and headline with the season, with winter and New Year looks, and the scrolling rings over it are removed."
+  },
+  "5629": {
+   "include": false
+  },
+  "5632": {
+   "include": true,
+   "area": "Website",
+   "feature": "Event badges",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The past-events badge carousel on the Challenges page now keeps the active badge centred, and the counter matches the centred badge, including the first and last badges."
   }
  }
 }
