@@ -19,15 +19,6 @@
    "doc_title": "Open Mo's Lab from a competition board or Data Sources",
    "summary": "You can now open Mo's Lab from your own row on a competition board, from Data Sources, and by tapping the ring caption when it shows a warning."
   },
-  "4383": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Mo's Lab",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Mo's Lab has new endings that point you to Health Connect or Apple Health access, or tell you when your tracker is behind."
-  },
   "4387": {
    "include": true,
    "area": "Coach Mo",
@@ -206,13 +197,7 @@
    "summary": "On iPhone, after you read a support ticket reply, the badge and \"Support replied\" banner clear for that ticket instead of staying."
   },
   "4421": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Profile",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Ordinary usernames such as peacock or Dickson are no longer refused as inappropriate at signup or in Change Username."
+   "include": false
   },
   "4422": {
    "include": true,
