@@ -100,6 +100,7 @@
                 "group": "When your numbers look wrong",
                 "pages": [
                   "troubleshooting/sync-issues",
+                  "troubleshooting/mos-lab",
                   "troubleshooting/data-sources",
                   "troubleshooting/why-numbers-differ-from-apple-health",
                   "troubleshooting/why-numbers-differ-from-your-tracker"
@@ -111,6 +112,11 @@
             "group": "Competitions",
             "pages": [
               "competitions/how-it-works",
+              "competitions/step-goals",
+              "competitions/classic-goals",
+              "competitions/todays-step-goal",
+              "competitions/ai-cover",
+              "competitions/participants",
               "competitions/scoring-reference",
               {
                 "group": "Competition types",
@@ -129,6 +135,7 @@
               "competitions/leaderboard",
               "competitions/crew-check-ins",
               "competitions/recaps",
+              "competitions/finished",
               "competitions/competition-history",
               "competitions/leagues",
               "troubleshooting/competition-issues"
@@ -140,10 +147,12 @@
               "engagement/streaks-shields",
               "engagement/badges",
               "engagement/daily-challenges",
+              "engagement/personal-challenge-finish",
               "engagement/weekly-challenges",
               "engagement/monthly-challenges",
               "engagement/seasonal-events",
-              "engagement/movetogether-wrapped",
+              "engagement/advent-calendar",
+              "engagement/community-poll",
               "engagement/event-paces",
               "engagement/daily-reminders",
               "engagement/sharing-your-wins"
@@ -154,6 +163,7 @@
             "pages": [
               "social-coach/what-makes-mo-different",
               "social-coach/coach-mo",
+              "social-coach/daily-race-target",
               "social-coach/coach-mo-capabilities",
               "social-coach/coach-plans-rest-days",
               "engagement/morning-brief",
@@ -174,8 +184,12 @@
             "group": "Friends and chat",
             "pages": [
               "social-coach/friends-feed",
+              "social-coach/friend-badges",
+              "social-coach/activity-comments",
               "social-coach/direct-messaging",
+              "social-coach/chat-photos-gifs",
               "social-coach/chat-announcements-mentions",
+              "social-coach/updates-reactions",
               "social-coach/communities",
               "account/referrals"
             ]
@@ -209,6 +223,7 @@
                   "account/profile",
                   "account/account-details",
                   "account/appearance-and-display",
+                  "account/holiday-effects",
                   "getting-started/language-and-region",
                   "account/notifications",
                   "troubleshooting/notification-problems",
