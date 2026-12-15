@@ -864,8 +864,7 @@
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": false,
-   "how_to": true,
-   "doc_title": "Share your Wrapped summary"
+   "how_to": true
   },
   "4537": {
    "include": false
@@ -1049,8 +1048,7 @@
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "4565": {
    "include": false
@@ -1216,16 +1214,14 @@
    "area": "Profile, settings and notifications",
    "feature": "MoveTogether Wrapped",
    "trivial": false,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "4605": {
    "include": true,
    "area": "Website",
    "feature": "MoveTogether Wrapped",
    "trivial": false,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "4606": {
    "include": false
@@ -1238,16 +1234,14 @@
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": false,
-   "how_to": true,
-   "doc_title": "Share your MoveTogether Wrapped"
+   "how_to": true
   },
   "4611": {
    "include": true,
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": false,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "4612": {
    "include": false
@@ -1257,16 +1251,14 @@
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "4615": {
    "include": true,
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "4618": {
    "include": false
@@ -1276,8 +1268,7 @@
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "4620": {
    "include": false
@@ -1320,8 +1311,7 @@
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "4634": {
    "include": true,
@@ -2006,8 +1996,7 @@
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": false,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "4776": {
    "include": false
@@ -2458,8 +2447,7 @@
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "4876": {
    "include": false
@@ -2499,8 +2487,7 @@
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "4882": {
    "include": true,
@@ -2528,8 +2515,7 @@
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "4888": {
    "include": false
@@ -4120,8 +4106,7 @@
    "area": "Seasonal events",
    "feature": "MoveTogether Wrapped",
    "trivial": false,
-   "how_to": true,
-   "doc_title": "Remove Wrapped from Home"
+   "how_to": true
   },
   "5158": {
    "include": false
@@ -4161,8 +4146,7 @@
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "5172": {
    "include": true,
@@ -5294,8 +5278,7 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": false,
-   "how_to": true,
-   "doc_title": "Make a pact in a competition"
+   "how_to": true
   },
   "5446": {
    "include": false
@@ -5371,8 +5354,7 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "5463": {
    "include": true,
@@ -5589,8 +5571,7 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "5555": {
    "include": true,
@@ -5606,16 +5587,14 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "5557": {
    "include": true,
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "5558": {
    "include": true,
@@ -5631,24 +5610,21 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": false,
-   "how_to": true,
-   "doc_title": "Change or end a pact"
+   "how_to": true
   },
   "5561": {
    "include": true,
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": false,
-   "how_to": true,
-   "doc_title": "See everyone's pacts in a competition"
+   "how_to": true
   },
   "5564": {
    "include": true,
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "5566": {
    "include": false
@@ -5661,8 +5637,7 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": false,
-   "how_to": true,
-   "doc_title": "Make a pact in a private competition"
+   "how_to": true
   },
   "5569": {
    "include": false
@@ -5672,8 +5647,7 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": false,
-   "how_to": true,
-   "doc_title": "Keep a pact going across rounds of a repeating competition"
+   "how_to": true
   },
   "5572": {
    "include": false
@@ -5701,8 +5675,7 @@
    "area": "Competitions",
    "feature": "Last One Standing",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "5583": {
    "include": true,
@@ -5724,8 +5697,7 @@
    "area": "Competitions",
    "feature": "Move Bingo",
    "trivial": false,
-   "how_to": true,
-   "doc_title": "Use power plays in Move Bingo"
+   "how_to": true
   },
   "5590": {
    "include": true,
@@ -5762,16 +5734,14 @@
    "area": "Competitions",
    "feature": "Move Bingo",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "5600": {
    "include": true,
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "5602": {
    "include": true,
@@ -5811,16 +5781,14 @@
    "area": "Competitions",
    "feature": "Move Bingo",
    "trivial": false,
-   "how_to": true,
-   "doc_title": "Choose personal or same goals in Move Bingo"
+   "how_to": true
   },
   "5611": {
    "include": true,
    "area": "Competitions",
    "feature": "Last One Standing",
    "trivial": false,
-   "how_to": true,
-   "doc_title": "When a Last One Standing day closes"
+   "how_to": true
   },
   "5612": {
    "include": true,
