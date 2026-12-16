@@ -1,261 +1,6 @@
 {
  "version": 2,
  "notes": {
-  "4381": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Mo's Lab",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Ask a person to look at your Mo's Lab report",
-   "summary": "Under any Mo's Lab report that did not end in a fix, an Ask a person to look button lets you ask a person to review it."
-  },
-  "4382": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Mo's Lab",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Open Mo's Lab from a competition board or Data Sources",
-   "summary": "You can now open Mo's Lab from your own row on a competition board, from Data Sources, and by tapping the ring caption when it shows a warning."
-  },
-  "4387": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Coach Mo looks sharper with clean edges on iPhone and Android, and the Mo tab icon is larger on iPhone."
-  },
-  "4388": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Mo's Lab",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Mo's Lab says Case closed only when your number has been corrected, and its error screen now offers Try again and a support chat button."
-  },
-  "4389": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Mo's Lab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Mo's Lab no longer offers Ask a person on a day whose number is already right, and only calls a score final once it is."
-  },
-  "4390": {
-   "include": true,
-   "area": "Other",
-   "feature": "Service status banner",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "A small banner appears on the website and in both apps while the status page reports a problem, and it clears by itself when the problem is resolved."
-  },
-  "4395": {
-   "include": false
-  },
-  "4397": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Subscription",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Find your subscription plan in Settings",
-   "summary": "On iPhone, Settings now opens with a Subscription section showing your plan and its renewal or end date, and a separate Upgrade to Pro row."
-  },
-  "4398": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "League board",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Free members whose only chat is their league can now open league chat."
-  },
-  "4400": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity rings",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the Home Screen rings widget now updates from background syncs instead of showing numbers from the last time you opened the app."
-  },
-  "4401": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Streaks",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the Keep going and Close buttons on the streak milestone sheet now work, and a milestone badge is celebrated only once."
-  },
-  "4402": {
-   "include": false
-  },
-  "4403": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Sign in",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, closing the Sign in with Apple sheet no longer shows an error, and Daily Goals shows dashes until your goals have loaded."
-  },
-  "4404": {
-   "include": true,
-   "area": "Challenges and Step Goals",
-   "feature": "Challenges board",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Weekly challenges now count your local Monday to Sunday, and today counts toward completing the challenge."
-  },
-  "4405": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Error messages",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, failed actions such as profile edits, sign-in or leaving a competition show a friendly message instead of raw server text."
-  },
-  "4406": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Compete tab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, double-tapping Create no longer makes two competitions, and leaving or deleting a competition now removes it from Compete and Home right away."
-  },
-  "4407": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Mo's Lab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, Mo's Lab keeps \"Today\" in step with the calendar when it is left open past midnight, so today and yesterday are labelled correctly."
-  },
-  "4408": {
-   "include": false
-  },
-  "4409": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the Advent calendar moves to the new day after midnight, and Home only shows a Morning Brief that is dated today."
-  },
-  "4412": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Subscription",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Check your plan and renewal date in Settings",
-   "summary": "On Android, Settings now opens with a Subscription section showing your plan and its renewal or end date, and the Subscription screen puts your plan first."
-  },
-  "4415": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Search",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, friend search now shows Accept for someone who already sent you a request, and signing out no longer leaves an old error or app icon badge behind."
-  },
-  "4416": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition invites",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, joining with a typed invite code no longer crashes when you are offline or the server has a problem; it shows a message instead."
-  },
-  "4417": {
-   "include": false
-  },
-  "4418": {
-   "include": false
-  },
-  "4420": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Support chat",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, after you read a support ticket reply, the badge and \"Support replied\" banner clear for that ticket instead of staying."
-  },
-  "4421": {
-   "include": false
-  },
-  "4422": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Friend profile",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "A friend's profile now shows their real day streak instead of a count that stopped at 7."
-  },
-  "4423": {
-   "include": true,
-   "area": "Other",
-   "feature": "Display settings",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, changing text size, display size, bold text or dark mode while the app is in the background no longer sends you back to the tabs."
-  },
-  "4424": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity sync",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Health syncs on iPhone and Android finish faster."
-  },
-  "4425": {
-   "include": false
-  },
-  "4428": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Race recap",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Race recap roasts no longer point at one member; a roast that does falls back to a line aimed at the whole group."
-  },
-  "4430": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Race recap",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "AI-written race recap lines no longer include emoji."
-  },
-  "4431": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Race recap",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "AI-written race recap lines no longer leave hidden characters behind that could show as boxes on some fonts."
-  },
   "4436": {
    "include": true,
    "area": "Other",
@@ -5496,6 +5241,15 @@
   "5518": {
    "include": false
   },
+  "5524": {
+   "include": true,
+   "area": "Movecoins",
+   "feature": "Movecoins",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Understand your Movecoins cash-out allowance",
+   "summary": "The Movecoins wallet on iPhone is redesigned to show your cash-out allowance, a month-by-month timeline, and what each gift card still needs."
+  },
   "5525": {
    "include": false
   },
@@ -5518,6 +5272,12 @@
    "include": false
   },
   "5544": {
+   "include": false
+  },
+  "5546": {
+   "include": false
+  },
+  "5547": {
    "include": false
   },
   "5549": {
@@ -5646,6 +5406,9 @@
   "5577": {
    "include": false
   },
+  "5578": {
+   "include": false
+  },
   "5579": {
    "include": false
   },
@@ -5717,6 +5480,14 @@
    "feature": "Move Bingo",
    "trivial": true,
    "how_to": false
+  },
+  "5599": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Pacts",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": ""
   },
   "5600": {
    "include": true,
@@ -5814,7 +5585,40 @@
    "doc_title": "",
    "summary": "The website homepage now changes its top photo and headline with the season, with winter and New Year looks, and the scrolling rings over it are removed."
   },
+  "5626": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Official challenges",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Join an official goal",
+   "summary": "Official goals close to new members once they start, and a started goal shows a disabled Join button saying \"You can join the next one.\""
+  },
+  "5627": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition details",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "If you haven't joined, the competition detail shows the rule instead of your step goal, and running competitions say which of your days would count if you join."
+  },
+  "5628": {
+   "include": false
+  },
   "5629": {
+   "include": false
+  },
+  "5630": {
+   "include": true,
+   "area": "Movecoins",
+   "feature": "Movecoins",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Movecoins history on iPhone and Android now labels Advent calendar rewards as Door gift, Buddy bonus, Community goal and Community tree instead of a generic Bonus."
+  },
+  "5631": {
    "include": false
   },
   "5632": {
@@ -5825,6 +5629,120 @@
    "how_to": false,
    "doc_title": "",
    "summary": "The past-events badge carousel on the Challenges page now keeps the active badge centred, and the counter matches the centred badge, including the first and last badges."
+  },
+  "5633": {
+   "include": false
+  },
+  "5636": {
+   "include": true,
+   "area": "Other",
+   "feature": "Theme contrast",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Filled buttons and accent-colored text on Android now have stronger contrast in both light and dark themes, which makes them easier to read."
+  },
+  "5638": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Activity charts",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Activity chart axes, the competition mode picker card and the Create competition button fit properly at the largest text size."
+  },
+  "5639": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Profile header",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The profile header now says \"Joined Nov 2026\" instead of \"Member since Nov 2026\", and the line is hidden when the join date is unknown."
+  },
+  "5640": {
+   "include": false
+  },
+  "5641": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Competition chat",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Chats strip hides direct messages whose other member is gone, and competition chat circles show the competition's default cover instead of a trophy."
+  },
+  "5642": {
+   "include": true,
+   "area": "Other",
+   "feature": "Android look",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, navigation bars, back buttons, menus and cards now use the standard Material look instead of imitating the iPhone glass style."
+  },
+  "5643": {
+   "include": false
+  },
+  "5644": {
+   "include": true,
+   "area": "Other",
+   "feature": "Bottom sheets",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, sheets now use the standard Material bottom sheet style instead of imitating the iPhone floating sheet."
+  },
+  "5647": {
+   "include": false
+  },
+  "5649": {
+   "include": true,
+   "area": "Other",
+   "feature": "Android look",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, tab backgrounds are plain instead of a pastel wash, and buttons and top bars use Material styling with a deeper accent color."
+  },
+  "5650": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Official challenges",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, joining an official goal that the app version doesn't support shows \"Update the app to join this goal.\""
+  },
+  "5652": {
+   "include": false
+  },
+  "5655": {
+   "include": false
+  },
+  "5656": {
+   "include": false
+  },
+  "5660": {
+   "include": false
+  },
+  "5669": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition notifications",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The two-days-left countdown notification now arrives when two days remain, counting today, instead of a day early."
+  },
+  "5672": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Countdowns",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Days left now counts today on every countdown in the app, so a Friday end shows 3 days left on Wednesday, 2 on Thursday and Last day on Friday."
   }
  }
 }
