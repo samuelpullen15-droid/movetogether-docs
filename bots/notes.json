@@ -1,282 +1,6 @@
 {
  "version": 2,
  "notes": {
-  "4436": {
-   "include": true,
-   "area": "Other",
-   "feature": "Home screen",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The service status banner now shows only on Home, sits below the navigation bar without covering content, and its title is no longer cut off at large text sizes."
-  },
-  "4437": {
-   "include": true,
-   "area": "Apple Watch",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Apple Watch, the microphone and audio stop right after Coach Mo hangs up, and reopening Coach Mo no longer shows \"Conversation ended\"."
-  },
-  "4438": {
-   "include": true,
-   "area": "Other",
-   "feature": "Onboarding",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, onboarding no longer gets stuck on dead-end steps or blank screens, and onboarding layouts at large text sizes on small iPhones are fixed."
-  },
-  "4439": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "League board",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Updates to leagues, streak freezes, overtake notifications and Coach Mo's scheduled notifications."
-  },
-  "4440": {
-   "include": true,
-   "area": "Other",
-   "feature": "Weekly recap",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, fixes cover the weekly recap's dates and retry button, Mo Moments after switching accounts, Coach settings, units, translations, and the Friends tab after blocking someone."
-  },
-  "4441": {
-   "include": true,
-   "area": "Other",
-   "feature": "Android fixes",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, fixes cover signing in after sign-out, tapping support-reply notifications, Coach Mo's sending-too-quickly message, notification settings, competition details and Health Connect."
-  },
-  "4442": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Friends tab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "After you block someone, their posts and comments no longer show in your feed, and Coach Mo now honors your AI personalization setting."
-  },
-  "4448": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Activity comments",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Delete or report a comment on an activity",
-   "summary": "On iPhone, comments and replies on a friend's activity now have a menu to delete them or report them."
-  },
-  "4449": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Activity comments",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Delete or report a comment on an activity",
-   "summary": "Members can now delete and report comments and replies on activity feed items."
-  },
-  "4450": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Activity comments",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Delete or report a comment on an activity",
-   "summary": "On Android, comments and replies on a friend's activity now have a menu to delete them or report them."
-  },
-  "4451": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Leave competition",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Leave a competition",
-   "summary": "On Android, a Leave competition item in the competition's More menu lets you leave a competition you joined, as on iPhone."
-  },
-  "4453": {
-   "include": false
-  },
-  "4454": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition details",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, deleting a competition now closes its detail screen and removes it from the Compete and Home lists, even if the confirm sheet is dismissed mid-delete."
-  },
-  "4455": {
-   "include": false
-  },
-  "4456": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "League board",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone at accessibility text sizes, names in league rows get the full row width so they no longer break in the middle of a word."
-  },
-  "4457": {
-   "include": false
-  },
-  "4458": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition notifications",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The \"your competition starts today\" notification now arrives on each member's own start day, including members far ahead of UTC such as in Sydney or Auckland."
-  },
-  "4459": {
-   "include": true,
-   "area": "Website",
-   "feature": "Profile",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The public profile page, its link description and its share image now call the streak a week streak instead of a day streak."
-  },
-  "4461": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "League board",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "League standings now show a member's day streak as 0 once it has lapsed, matching what their friend profile shows."
-  },
-  "4462": {
-   "include": false
-  },
-  "4463": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Coach Mo's Monday weekly check-in now reaches every eligible member instead of leaving some out."
-  },
-  "4464": {
-   "include": false
-  },
-  "4465": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Competition chat",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, a competition's group chat now leaves your chat list after you leave the competition, without waiting for another refresh."
-  },
-  "4466": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Data sources",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, a temporary failure reading Health Connect permissions no longer makes a connected account look disconnected or bring up the reconnect dialog."
-  },
-  "4467": {
-   "include": true,
-   "area": "Other",
-   "feature": "Support chat",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, reading a support ticket's reply now clears its unread count from the badge, the Help count and the \"Support replied\" banner."
-  },
-  "4468": {
-   "include": true,
-   "area": "Apple Watch",
-   "feature": "Activity rings",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Apple Watch, the watch face Move ring now uses your MoveTogether goal instead of the Apple Health goal."
-  },
-  "4469": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity sync",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, Sync activity keeps running past 30 seconds instead of cancelling, and a message tells you when it finishes or if it didn't finish."
-  },
-  "4471": {
-   "include": false
-  },
-  "4472": {
-   "include": false
-  },
-  "4474": {
-   "include": false
-  },
-  "4475": {
-   "include": true,
-   "area": "Other",
-   "feature": "Text wrapping",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone at the largest text size, several screens now stack their rows so words no longer break in the middle."
-  },
-  "4476": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Data sources",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the Open app button on the Garmin Connect onboarding step can be reached by scrolling at the largest text size, including after a failed connection."
-  },
-  "4477": {
-   "include": false
-  },
-  "4478": {
-   "include": false
-  },
-  "4480": {
-   "include": false
-  },
-  "4481": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Text wrapping",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone at the largest text size, long words in competition titles no longer break in the middle; the title shrinks to fit instead."
-  },
-  "4483": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, Coach Mo's head moves at a livelier pace, and Mo at the top of a conversation now moves and thinks instead of staying still."
-  },
-  "4484": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Morning Brief",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the Morning Brief sheet shows Coach Mo in a bathrobe with a coffee, who yawns and stretches when it opens, replacing the old orb."
-  },
   "4486": {
    "include": false
   },
@@ -5292,6 +5016,9 @@
    "doc_title": "",
    "summary": "On iPhone, opening a public competition you haven't joined no longer flashes a \"Couldn't load\" error, and the Join button is a capsule clear of the tab bar."
   },
+  "5552": {
+   "include": false
+  },
   "5553": {
    "include": true,
    "area": "Competitions",
@@ -5486,8 +5213,7 @@
    "area": "Social and chat",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "5600": {
    "include": true,
@@ -5726,6 +5452,18 @@
   "5660": {
    "include": false
   },
+  "5661": {
+   "include": false
+  },
+  "5662": {
+   "include": false
+  },
+  "5663": {
+   "include": false
+  },
+  "5668": {
+   "include": false
+  },
   "5669": {
    "include": true,
    "area": "Competitions",
@@ -5743,6 +5481,102 @@
    "how_to": false,
    "doc_title": "",
    "summary": "Days left now counts today on every countdown in the app, so a Friday end shows 3 days left on Wednesday, 2 on Thursday and Last day on Friday."
+  },
+  "5676": {
+   "include": false
+  },
+  "5678": {
+   "include": false
+  },
+  "5679": {
+   "include": false
+  },
+  "5681": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Move Bingo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": ""
+  },
+  "5683": {
+   "include": true,
+   "area": "Website",
+   "feature": "Join page",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The invite page now gives iPhone invitees corrected steps: install the app, tap Open in App before creating an account, then sign up, or contact us if stuck."
+  },
+  "5684": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Join a competition with an invite code",
+   "summary": "On Android, an invite link or code now joins you even if you reach the onboarding Member screen first, and that screen offers a Have an invite code option."
+  },
+  "5685": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Move Bingo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": ""
+  },
+  "5688": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Move Bingo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": ""
+  },
+  "5689": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Beta labels",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "held_for": "Last One Standing"
+  },
+  "5691": {
+   "include": true,
+   "area": "Website",
+   "feature": "Join page",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Tapping App Store, Google Play or Open in App on the invite page copies the invite link first so the app can pick it up after install."
+  },
+  "5692": {
+   "include": false
+  },
+  "5695": {
+   "include": true,
+   "area": "Website",
+   "feature": "Join page",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The website's invite page shows the invite code and store buttons straight away and opens the app only when you tap Open in App."
+  },
+  "5696": {
+   "include": false
+  },
+  "5698": {
+   "include": true,
+   "area": "Other",
+   "feature": "Onboarding",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, the onboarding header and steps no longer sit under the status bar, navigation bar or keyboard, and text on goal scenes uses the scene's colours."
+  },
+  "5700": {
+   "include": false
   }
  }
 }
