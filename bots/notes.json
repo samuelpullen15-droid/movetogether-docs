@@ -139,15 +139,6 @@
    "doc_title": "",
    "summary": "On iPhone, the Challenge tracker tells a member when missed days have put the days goal out of reach."
   },
-  "4561": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Leaderboard",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Final standings for competition rounds with more than 1000 participants now include every participant."
-  },
   "4562": {
    "include": true,
    "area": "Challenges and Step Goals",
@@ -156,18 +147,6 @@
    "how_to": false,
    "doc_title": "",
    "summary": "On Android, a member who has missed too many days sees a notice on their challenge tracker saying the days goal is now out of reach."
-  },
-  "4565": {
-   "include": false
-  },
-  "4566": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, swapping a door or using or gifting a Snow Day no longer shows a success message, and a refused action shows an alert with the reason."
   },
   "4567": {
    "include": false
@@ -180,27 +159,6 @@
    "how_to": true,
    "doc_title": "Create a competition cover with AI",
    "summary": "On Android, the competition cover picker has a Create with AI option where members describe an idea, pick a style and use the generated image as the cover."
-  },
-  "4569": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Advent calendar shows a placeholder in the calendar's own shape while it loads, instead of a lone spinner."
-  },
-  "4570": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "A past Advent door that hasn't synced yet no longer counts as lost, so the badge can stay reachable while the event is still active."
-  },
-  "4572": {
-   "include": false
   },
   "4573": {
    "include": true,
