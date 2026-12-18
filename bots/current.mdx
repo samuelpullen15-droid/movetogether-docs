@@ -166,7 +166,7 @@ Internal work (tests, tooling, refactors) is left out.
 - **AI competition cover art**
   - On Android, the competition cover picker has a Create with AI option where members describe an idea, pick a style and use the generated image as the cover. *(Live, 2026-11-19)*
   - On iPhone, Create with AI is a new choice in the competition cover picker when creating or editing a competition, using a member's idea and chosen style. *(Live, 2026-11-19)*
-- **Smaller fixes and polish** (77)
+- **Smaller fixes and polish** (76)
   - *Live:*
     - On iPhone, a competition invite from a join link is remembered more reliably when a new member installs and opens the app.
     - On iPhone, joining a competition from a link no longer shows "Couldn't load competition" right after you join.
@@ -244,7 +244,6 @@ Internal work (tests, tooling, refactors) is left out.
     - On Android, the selected pace option in the event pace panel uses the event's own color in dark mode.
     - On Android, the selected pace option in the pace panel uses the event's own color in dark mode instead of a lightened one, so the white label stays readable.
     - On Android, a timed story slide no longer moves on to the next slide while you are scrolling it.
-    - Final standings for competition rounds with more than 1000 participants now include every participant.
 
 ### Challenges and Step Goals
 
@@ -465,10 +464,9 @@ Internal work (tests, tooling, refactors) is left out.
   - The 25 Days of Christmas present is now a rendered 3D wrapped gift with a redone unwrap animation on iPhone and Android. *(Live, 2026-11-24)*
   - On iPhone, Santa Mo peeks in above the Advent calendar doors every few seconds, and is hidden with Reduce Motion or large text sizes. *(Live, 2026-11-19)*
   - On Android, you can pull down on the Advent calendar to refresh it, and a message appears if the refresh fails. *(Live, 2026-11-18)*
-  - A past Advent door that hasn't synced yet no longer counts as lost, so the badge can stay reachable while the event is still active. *(Live, 2026-11-18)*
 - **Resolution Month**: On Android, Resolution Month now looks like iPhone, with the same top bar, month grid and progress tally. *(Live, 2026-11-24)*
 - **Holiday app icon**: The app switches to the holiday icon during the holiday season and back to the regular icon afterwards, by itself, on iPhone and Android. *(Live, 2026-11-19)*
-- **Smaller fixes and polish** (39)
+- **Smaller fixes and polish** (37)
   - *Live:*
     - The Snow Day confirmation on the Advent calendar is easier to read on iPhone and Android, with a solid background and clearer buttons.
     - Advent doors covered by a Snow Day now show as counted toward Holiday Hero, and tapping one says so, instead of looking missed.
@@ -507,8 +505,6 @@ Internal work (tests, tooling, refactors) is left out.
     - On Android, the Advent calendar stops waiting on a stalled refresh after 15 seconds and shows the failed-refresh warning only while the screen is open.
     - On Android, the dare card in the Advent unwrap sheet now sits in the opening of the opened present, with the lid tilted above it, as on iPhone.
     - On the Advent gift sheet, when more doors are needed than days remain, the line shows only how many doors are still needed, without the days-left sentence.
-    - On Android, the Advent calendar shows a placeholder in the calendar's own shape while it loads, instead of a lone spinner.
-    - On Android, swapping a door or using or gifting a Snow Day no longer shows a success message, and a refused action shows an alert with the reason.
 
 ### Movecoins
 
