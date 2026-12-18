@@ -22,15 +22,15 @@ How to use this page:
 
 | App | Live version | In the store since |
 | --- | --- | --- |
-| iPhone (App Store) | 2.4.1 | see the App Store |
+| iPhone (App Store) | 2.4.1 | 2026-12-18 |
 | Android (Google Play) | 2.4.0 | see Google Play |
 
 Server and website changes reach members without an app update. Server state is from 2026-12-18, website state from 2026-12-18.
 
 ### Switched on now
 
-- Last One Standing
-- Move Bingo
+- Last One Standing (Beta)
+- Move Bingo (Beta)
 - Coach Mo in your races
 - AI competition cover art
 - GIFs in chat
@@ -133,6 +133,7 @@ Internal work (tests, tooling, refactors) is left out.
   - On Android, the competition detail screen gets the iOS-style toolbar with a Communicate menu and a More menu, including Group chat and Rematch, and centred Leave and Delete confirmations. *(Live, 2026-11-25)*
   - On Android, the competition detail screen has a full-width cover photo at the top, and leaderboard rows show members' photos. *(Live, 2026-11-23)*
 - **Move Bingo**
+  - On Android, Move Bingo adds a competition type with a board, tile cards, power plays, results and a feed. *(Live, 2026-12-15)*
   - On iPhone, Move Bingo adds a competition type with a board, tile cards, power plays, results and a feed. *(Live, 2026-12-15)*
   - In Move Bingo, each day's activity is split across tiles instead of counting toward all of them, and hosts can choose Personal or Same for everyone goals. *(Live, 2026-12-15)*
   - Move Bingo power plays now send a notification to the target of a freeze or boost and add entries to the competition feed. *(Live, 2026-12-12)*
@@ -616,7 +617,7 @@ Internal work (tests, tooling, refactors) is left out.
 - **App banner**: When the app can't reach MoveTogether, a dismissible notice appears in the Home status banner and clears itself once it reconnects; the full-screen maintenance wall only appears for declared maintenance. *(Live, 2026-11-22)*
 - **Smaller fixes and polish** (61)
   - *Live:*
-    - Fixes a crash that closed the app shortly after launch for signed-in members on iPhone in version 2.4.0.
+    - Fixes a crash on iPhone in version 2.4.0 that closed the app immediately at launch for signed-in members.
     - On Android, the onboarding header and steps no longer sit under the status bar, navigation bar or keyboard, and text on goal scenes uses the scene's colours.
     - On Android, tab backgrounds are plain instead of a pastel wash, and buttons and top bars use Material styling with a deeper accent color.
     - Filled buttons and accent-colored text on Android now have stronger contrast in both light and dark themes, which makes them easier to read.

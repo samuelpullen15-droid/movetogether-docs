@@ -4801,7 +4801,13 @@
    "include": false
   },
   "5578": {
-   "include": false
+   "include": true,
+   "area": "Competitions",
+   "feature": "Move Bingo",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Play Move Bingo",
+   "summary": "On Android, Move Bingo adds a competition type with a board, tile cards, power plays, results and a feed."
   },
   "5579": {
    "include": false
@@ -5391,7 +5397,7 @@
    "trivial": true,
    "how_to": false,
    "doc_title": "",
-   "summary": "Fixes a crash that closed the app shortly after launch for signed-in members on iPhone in version 2.4.0."
+   "summary": "Fixes a crash on iPhone in version 2.4.0 that closed the app immediately at launch for signed-in members."
   }
  }
 }
