@@ -1,246 +1,6 @@
 {
  "version": 2,
  "notes": {
-  "4486": {
-   "include": false
-  },
-  "4487": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Morning Brief",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Morning Brief shows Coach Mo in a bathrobe with a coffee above the greeting, matching iPhone."
-  },
-  "4488": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition invites",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, if joining with an invite code during onboarding fails, an error message now appears and the typed code is kept when the sheet is reopened."
-  },
-  "4491": {
-   "include": true,
-   "area": "Other",
-   "feature": "Onboarding",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the \"Shoes on?\" line and subtitle on the Get Started onboarding screen now use a colour that is easier to read against the blue background."
-  },
-  "4496": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Classic and Santa Coach Mo heads move at the same pace as on iPhone, and Mo at the top of a conversation now moves and thinks."
-  },
-  "4497": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "All Events",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone and Apple Watch, ended seasonal events are now labelled ENDED instead of WRAPPED."
-  },
-  "4498": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "All Events",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the pill on an ended seasonal event now says ENDED instead of WRAPPED."
-  },
-  "4499": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, seasonal events you've joined, like 25 Days of Christmas and Resolution Month, open as joined from Compete or Home instead of briefly showing the Join screen."
-  },
-  "4500": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the Advent calendar refreshes when a health sync finishes, so door progress and the Today tile stay up to date."
-  },
-  "4501": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, an unwrapped Advent door is marked straight away, so the present doesn't come back wrapped or keep saying to unwrap today's gift."
-  },
-  "4502": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The Advent calendar now pays a door's present, such as Door 25's Movecoins, when activity syncs after the event's end in the member's local time."
-  },
-  "4503": {
-   "include": false
-  },
-  "4504": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Resolution Month",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, Resolution Month no longer shows Join after the event has ended."
-  },
-  "4505": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The Advent calendar no longer says the badge is out of reach when Snow Day covers could still give the member enough badge days."
-  },
-  "4506": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Competition invites",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Members who join a seasonal Challenge with an invite code or a friend's invitation now get a pace assigned, like other joiners."
-  },
-  "4507": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "All Events",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Seasonal event lists now show the correct number of joined members even when seasonal events together have more than 1,000 participants."
-  },
-  "4508": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Resolution Month",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, Resolution Month no longer shows Join to a member who already joined when the leaderboard fails to load."
-  },
-  "4509": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Limited-time events",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "When a large seasonal Challenge ends, every member's days are now judged at their own pace, even past 1,000 participants."
-  },
-  "4510": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Advent calendar's friend nudge now appears only on today's gift instead of under every opened door's gift."
-  },
-  "4511": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Advent calendar's friend avatars now show a whole flag or joined emoji as the initial instead of half of it."
-  },
-  "4512": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "When Advent calendar doors unlock",
-   "summary": "The Advent calendar now decides which door is today using the time zone the member joined in, not their current device time zone."
-  },
-  "4513": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Resolution Month",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Resolution Month's reward line now names the member's own pace, such as closing 1 ring a day on 20 days for Easy."
-  },
-  "4514": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Badges",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "A seasonal badge earned by two syncs at the same moment now sends only one badge-earned notification."
-  },
-  "4515": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Competition notifications",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Seasonal events without a leaderboard no longer send ranking-based start, countdown, halfway and last-call notifications."
-  },
-  "4516": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Advent calendar's door tile no longer draws the 2x badge over the door number, because the row now grows to fit."
-  },
-  "4517": {
-   "include": false
-  },
-  "4518": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Pace sheet",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Change your pace in a seasonal Challenge",
-   "summary": "Seasonal Challenges no longer automatically move members up to a harder pace on day 3, though members can still choose to move up themselves."
-  },
-  "4519": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "In the Advent calendar, doors already swapped or covered by a Snow Day keep counting even if that power-up is later turned off."
-  },
-  "4520": {
-   "include": false
-  },
-  "4521": {
-   "include": false
-  },
   "4522": {
    "include": true,
    "area": "Coach Mo",
@@ -268,15 +28,6 @@
    "doc_title": "",
    "summary": "On iPhone, Santa Mo peeks in above the Advent calendar doors every few seconds, and is hidden with Reduce Motion or large text sizes."
   },
-  "4528": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, a joined Advent calendar opens straight to the calendar without first flashing the generic competition details screen."
-  },
   "4529": {
    "include": true,
    "area": "Coach Mo",
@@ -286,43 +37,6 @@
    "doc_title": "",
    "summary": "On iPhone, a one-time sheet introduces the new Coach Mo, and he climbs onto the recap card on Home."
   },
-  "4530": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Resolution Month",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, Resolution Month now warns you when its badge is already out of reach, as it does on iPhone."
-  },
-  "4532": {
-   "include": false
-  },
-  "4534": {
-   "include": false
-  },
-  "4535": {
-   "include": false
-  },
-  "4536": {
-   "include": true,
-   "area": "Other",
-   "feature": "MoveTogether Wrapped",
-   "trivial": false,
-   "how_to": true
-  },
-  "4537": {
-   "include": false
-  },
-  "4538": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the German Advent calendar fits better on small 320dp phones, including the snow badge, the Einsetzen label and the Snow Day card."
-  },
   "4542": {
    "include": true,
    "area": "Coach Mo",
@@ -331,18 +45,6 @@
    "how_to": false,
    "doc_title": "",
    "summary": "On iPhone, Coach Mo appears on the empty Friends, Compete, chat, new message and history screens in place of the old icons."
-  },
-  "4543": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, Coach Mo appears thinking on the Couldn't load screens for Compete, All friends and New Message, replacing the old icons."
-  },
-  "4544": {
-   "include": false
   },
   "4545": {
    "include": false
@@ -364,21 +66,6 @@
    "how_to": false,
    "doc_title": "",
    "summary": "On iPhone, Coach Mo waves on the launch screen in place of the spinner, appearing after half a second if the app is still loading."
-  },
-  "4549": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Resolution Month",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the Resolution Month description on the How it works card now shows in German, Spanish and French for members who haven't joined."
-  },
-  "4550": {
-   "include": false
-  },
-  "4551": {
-   "include": false
   },
   "4552": {
    "include": true,
@@ -452,15 +139,6 @@
    "doc_title": "",
    "summary": "On iPhone, the Challenge tracker tells a member when missed days have put the days goal out of reach."
   },
-  "4560": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Five Spanish and French Advent door dares are reworded to be clearer and more accurate on iPhone and Android."
-  },
   "4561": {
    "include": true,
    "area": "Competitions",
@@ -478,22 +156,6 @@
    "how_to": false,
    "doc_title": "",
    "summary": "On Android, a member who has missed too many days sees a notice on their challenge tracker saying the days goal is now out of reach."
-  },
-  "4563": {
-   "include": true,
-   "area": "Challenges and Step Goals",
-   "feature": "Personal challenges",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the personal challenge header no longer runs the day tally into the title on small phones in German."
-  },
-  "4564": {
-   "include": true,
-   "area": "Other",
-   "feature": "MoveTogether Wrapped",
-   "trivial": true,
-   "how_to": false
   },
   "4565": {
    "include": false
@@ -4965,6 +4627,9 @@
   "5518": {
    "include": false
   },
+  "5520": {
+   "include": false
+  },
   "5524": {
    "include": true,
    "area": "Movecoins",
@@ -5128,13 +4793,21 @@
    "area": "Competitions",
    "feature": "Move Bingo",
    "trivial": false,
-   "how_to": true
+   "how_to": true,
+   "doc_title": "Play Move Bingo",
+   "summary": "On iPhone, Move Bingo adds a competition type with a board, tile cards, power plays, results and a feed."
   },
   "5577": {
    "include": false
   },
   "5578": {
-   "include": false
+   "include": true,
+   "area": "Competitions",
+   "feature": "Move Bingo",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Play Move Bingo",
+   "summary": "On Android, Move Bingo adds a competition type with a board, tile cards, power plays, results and a feed."
   },
   "5579": {
    "include": false
@@ -5145,9 +4818,11 @@
   "5581": {
    "include": true,
    "area": "Competitions",
-   "feature": "Last One Standing",
+   "feature": "Competition invites",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Invitations by code for Last One Standing competitions show a start date instead of a placeholder 21-day range."
   },
   "5583": {
    "include": true,
@@ -5169,7 +4844,9 @@
    "area": "Competitions",
    "feature": "Move Bingo",
    "trivial": false,
-   "how_to": true
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Move Bingo power plays now send a notification to the target of a freeze or boost and add entries to the competition feed."
   },
   "5590": {
    "include": true,
@@ -5206,7 +4883,9 @@
    "area": "Competitions",
    "feature": "Move Bingo",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Move Bingo labels the first bingo correctly when several land together, and sends notifications for each bingo day."
   },
   "5599": {
    "include": true,
@@ -5240,7 +4919,8 @@
    "feature": "What's New",
    "trivial": false,
    "how_to": false,
-   "held_for": "Last One Standing"
+   "doc_title": "",
+   "held_for": "Pacts"
   },
   "5608": {
    "include": false
@@ -5251,29 +4931,35 @@
    "feature": "Activity sync",
    "trivial": true,
    "how_to": false,
-   "held_for": "Last One Standing"
+   "doc_title": "",
+   "summary": "On iPhone, more of each day's activity reaches the server before midnight with the app closed, so standings read a fuller day."
   },
   "5610": {
    "include": true,
    "area": "Competitions",
    "feature": "Move Bingo",
    "trivial": false,
-   "how_to": true
+   "how_to": true,
+   "doc_title": "Choose Move Bingo goals and how activity counts",
+   "summary": "In Move Bingo, each day's activity is split across tiles instead of counting toward all of them, and hosts can choose Personal or Same for everyone goals."
   },
   "5611": {
    "include": true,
    "area": "Competitions",
    "feature": "Last One Standing",
    "trivial": false,
-   "how_to": true
+   "how_to": true,
+   "doc_title": "How Last One Standing days close",
+   "summary": "Last One Standing days close 1 hour after midnight, and an evening sync-check notification is now sent."
   },
   "5612": {
    "include": true,
    "area": "Activity and trackers",
    "feature": "Activity sync",
-   "trivial": true,
+   "trivial": false,
    "how_to": false,
-   "held_for": "Last One Standing"
+   "doc_title": "",
+   "summary": "On Android, a late-evening Health Connect sync sends the last hours of the day's activity before midnight without opening the app."
   },
   "5614": {
    "include": false
@@ -5497,7 +5183,17 @@
    "feature": "Move Bingo",
    "trivial": true,
    "how_to": false,
-   "doc_title": ""
+   "doc_title": "",
+   "summary": "The Move Bingo swap moment and its replay now show the tile that was replaced."
+  },
+  "5682": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, a new member who installed from a competition invite link can now join that competition after signing up, using the stored invite code."
   },
   "5683": {
    "include": true,
@@ -5521,26 +5217,37 @@
    "include": true,
    "area": "Competitions",
    "feature": "Move Bingo",
-   "trivial": false,
+   "trivial": true,
    "how_to": false,
-   "doc_title": ""
+   "doc_title": "",
+   "summary": "On iPhone, the Move Bingo Freeze sheet shows the target and the rule, keeps its layout while sending, and plays the frost before it closes."
   },
   "5688": {
    "include": true,
    "area": "Competitions",
    "feature": "Move Bingo",
-   "trivial": false,
+   "trivial": true,
    "how_to": false,
-   "doc_title": ""
+   "doc_title": "",
+   "summary": "On Android, the Move Bingo Freeze sheet shows the target and the rule, keeps its layout while sending, and plays the moment before it closes."
   },
   "5689": {
    "include": true,
    "area": "Competitions",
-   "feature": "Beta labels",
+   "feature": "Last One Standing",
    "trivial": true,
    "how_to": false,
    "doc_title": "",
-   "held_for": "Last One Standing"
+   "summary": "Last One Standing and Move Bingo are marked Beta in What's New, the Create screen and the competition info sheet, so rough edges read as expected."
+  },
+  "5690": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, a join link copied from the web page is picked up after installing from the App Store, so new members can join the competition they were invited to."
   },
   "5691": {
    "include": true,
@@ -5566,6 +5273,15 @@
   "5696": {
    "include": false
   },
+  "5697": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, opening a join link now shows the same competition invite sheet as in-app invites, with the cover, details and Join or Not now buttons."
+  },
   "5698": {
    "include": true,
    "area": "Other",
@@ -5575,8 +5291,113 @@
    "doc_title": "",
    "summary": "On Android, the onboarding header and steps no longer sit under the status bar, navigation bar or keyboard, and text on goal scenes uses the scene's colours."
   },
+  "5699": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, opening a join link now shows a competition invite bottom sheet like the in-app invite, instead of a plain dialog."
+  },
   "5700": {
    "include": false
+  },
+  "5701": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, a join link copied before installing is picked up on first open, so new members are still asked to join the invited competition."
+  },
+  "5702": {
+   "include": false
+  },
+  "5703": {
+   "include": false
+  },
+  "5704": {
+   "include": false
+  },
+  "5705": {
+   "include": false
+  },
+  "5706": {
+   "include": false
+  },
+  "5707": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Move Bingo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, VoiceOver now reads out the reason when a Move Bingo play is refused or fails to send."
+  },
+  "5708": {
+   "include": false
+  },
+  "5709": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "After you join a competition with its invite code, the pending invitation no longer stays in your invitations or in the host's Invited list."
+  },
+  "5710": {
+   "include": false
+  },
+  "5712": {
+   "include": false
+  },
+  "5714": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, a join link copied before installing is still picked up if a notification or dialog briefly appears when the app first opens."
+  },
+  "5717": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition details",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, joining a competition from a link no longer shows \"You can't see this competition\" right after you join."
+  },
+  "5718": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition details",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, joining a competition from a link no longer shows \"Couldn't load competition\" right after you join."
+  },
+  "5719": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, a competition invite from a join link is remembered more reliably when a new member installs and opens the app."
+  },
+  "5720": {
+   "include": true,
+   "area": "Other",
+   "feature": "App launch",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Fixes a crash on iPhone in version 2.4.0 that closed the app immediately at launch for signed-in members."
   }
  }
 }
