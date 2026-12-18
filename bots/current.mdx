@@ -31,6 +31,7 @@ Server and website changes reach members without an app update. Server state is 
 
 - Last One Standing (Beta)
 - Move Bingo (Beta)
+- Pacts
 - Coach Mo in your races
 - AI competition cover art
 - GIFs in chat
@@ -40,7 +41,6 @@ Server and website changes reach members without an app update. Server state is 
 
 ### Not available yet (don't tell members these exist)
 
-- **Pacts**: not available yet.
 - **MoveTogether Wrapped**: not available yet.
 
 ### The basics
@@ -137,7 +137,13 @@ Internal work (tests, tooling, refactors) is left out.
   - On iPhone, Move Bingo adds a competition type with a board, tile cards, power plays, results and a feed. *(Live, 2026-12-15)*
   - In Move Bingo, each day's activity is split across tiles instead of counting toward all of them, and hosts can choose Personal or Same for everyone goals. *(Live, 2026-12-15)*
   - Move Bingo power plays now send a notification to the target of a freeze or boost and add entries to the competition feed. *(Live, 2026-12-12)*
-- **Pacts**: work continued (11 changes). Not available yet; don't tell members it exists.
+- **Pacts**
+  - On iPhone, pacts no longer appear on leaderboard rows; a Pacts row in the competition opens a new Pacts view that shows your pact. *(Live, 2026-12-15)*
+  - A pact now carries over into the next round of a repeating competition. *(Live, 2026-12-11)*
+  - Pacts can only be made in private competitions; if a private competition becomes public, started pacts finish at the end of the current week and no new pacts can be made. *(Live, 2026-12-11)*
+  - A signed pact week stands: changes to a pact start the following week, and ending a pact makes the current week its last. *(Live, 2026-12-11)*
+  - Pacts arrive on iPhone, with screens and sheets to make, edit and end a pact, plus pact rows in the competition feed and notifications that open the competition. *(Live, 2026-12-09)*
+  - Pacts arrive on Android, with screens and sheets to make, edit and end a pact, plus pact rows in the competition feed and notifications that open the competition. *(Live, 2026-12-08)*
 - **Competition type picker**
   - On Android, choosing a competition type when creating one is now an illustrated "What kind of competition?" carousel with a Continue button. *(Live, 2026-12-15)*
   - On iPhone, choosing a competition type when creating one is now an illustrated "What kind of competition?" carousel with a Continue button. *(Live, 2026-12-15)*
@@ -166,7 +172,7 @@ Internal work (tests, tooling, refactors) is left out.
 - **AI competition cover art**
   - On Android, the competition cover picker has a Create with AI option where members describe an idea, pick a style and use the generated image as the cover. *(Live, 2026-11-19)*
   - On iPhone, Create with AI is a new choice in the competition cover picker when creating or editing a competition, using a member's idea and chosen style. *(Live, 2026-11-19)*
-- **Smaller fixes and polish** (76)
+- **Smaller fixes and polish** (82)
   - *Live:*
     - On iPhone, a competition invite from a join link is remembered more reliably when a new member installs and opens the app.
     - On iPhone, joining a competition from a link no longer shows "Couldn't load competition" right after you join.
@@ -179,17 +185,24 @@ Internal work (tests, tooling, refactors) is left out.
     - Last One Standing and Move Bingo are marked Beta in What's New, the Create screen and the competition info sheet, so rough edges read as expected.
     - The Move Bingo swap moment and its replay now show the tile that was replaced.
     - The two-days-left countdown notification now arrives when two days remain, counting today, instead of a day early.
+    - On iPhone, the Cancel change button on the Your pact card is now a full-width rounded button instead of a small bordered one.
     - On iPhone, opening a public competition you haven't joined no longer flashes a "Couldn't load" error, and the Join button is a capsule clear of the tab bar.
+    - On iPhone, Pacts sheets now open at the height of their content, and the action button is a smaller rounded button.
+    - On Android, a member with no pact now keeps a plain leaderboard row instead of showing a "No pact yet" line.
     - On iPhone, the competition cycle picker is a scrolling strip of cycle chips that opens on the current cycle, and "Go to week N" now opens that week.
+    - The Keep it and End it buttons on an on-hold pact and the Make a pact button are now full-width rounded buttons on iPhone and Android.
+    - On iPhone, members without a pact no longer show a "No pact yet" line under their leaderboard row, and leaderboard scores return to full size.
     - On Android, the round recap card's "Go to week" button now opens the week it names, and TalkBack announces which round is the current one.
     - Move Bingo labels the first bingo correctly when several land together, and sends notifications for each bingo day.
     - Invitations by code for Last One Standing competitions show a start date instead of a placeholder 21-day range.
+    - Ending a pact after a pending change's start day has begun no longer loses that change.
     - On iPhone, the Invites page in the competition composer now uses the system search bar to search for people by name or username.
     - On iPhone, the head-to-head, taunt and cycle pickers now use system menus and controls, and the survey rating and repeat options read out clearer labels for screen readers.
     - On Android, the league board opens on the same week as the Compete card, and rank changes animate instead of jumping.
     - On iPhone, the league board opens on the same week as the Compete card, and rank changes move smoothly instead of jumping.
     - On Android, removing a finished competition card fades it out and slides the cards below up.
     - On Android, tapping the locked Custom taunt option or Write your own in the clap-back sheet now opens the upgrade screen instead of a dead end.
+    - On iPhone, a leftover end-pact question no longer shows when another Pacts sheet opens, and a German Pacts message now uses the correct apostrophe.
     - On iPhone, opening a competition's details no longer crashes the app.
     - A repeating competition's round that is waiting on results now shows in Finished as Finalizing results, instead of disappearing from Compete between rounds.
     - Discover hero cards show the goal in the stat strip, drop the Badge reward stat, use the same art on card and detail, and centre Join beside the time pill.
@@ -243,7 +256,6 @@ Internal work (tests, tooling, refactors) is left out.
     - On Android, competition details no longer show Finalizing a day early when the phone's timezone differs from the account's timezone.
     - On Android, the selected pace option in the event pace panel uses the event's own color in dark mode.
     - On Android, the selected pace option in the pace panel uses the event's own color in dark mode instead of a lightened one, so the white label stays readable.
-    - On Android, a timed story slide no longer moves on to the next slide while you are scrolling it.
 
 ### Challenges and Step Goals
 
@@ -359,7 +371,6 @@ Internal work (tests, tooling, refactors) is left out.
 
 ### Social and chat
 
-- **Pacts**: work continued (1 change). Not available yet; don't tell members it exists.
 - **Friends tab**
   - Members with no friends now see ways to find a first friend at the top of the Friends tab instead of a blank space. *(Live, 2026-12-08)*
   - On Android, the Social tab is now one screen with a Chats strip on the Feed and a Social back button on Chats, replacing the Feed and Chats picker. *(Live, 2026-11-26)*
@@ -598,6 +609,9 @@ Internal work (tests, tooling, refactors) is left out.
   - On Android, sheets now use the standard Material bottom sheet style instead of imitating the iPhone floating sheet. *(Live, 2026-12-16)*
   - On Android, sheets such as comments, team members and join by code now float at a partial height and go edge to edge when expanded, like on iPhone. *(Live, 2026-11-27)*
 - **Android look**: On Android, navigation bars, back buttons, menus and cards now use the standard Material look instead of imitating the iPhone glass style. *(Live, 2026-12-16)*
+- **What's New**
+  - The What's New screen for the 2.4.0 update introduces Last One Standing, Move Bingo, Make a pact and the illustrated competition type picker on iPhone and Android. *(Live, 2026-12-15)*
+  - The What's New page for 2.3 now lists every change in that release and appears again in 2.3.2 for members who already saw it. *(Live, 2026-11-25)*
 - **Badges**
   - The Badges screen shows each section as list rows, collapsed to the three most relevant badges, with See all to open the full list. *(Live, 2026-12-04)*
   - The Badges screen shows an "N of M unlocked" header, progress on locked badges, a Yours / All players switch, and a new Activity group for steps and ring badges. *(Live, 2026-11-29)*
@@ -607,7 +621,6 @@ Internal work (tests, tooling, refactors) is left out.
   - On Android, the bottom tab bar is now a floating glass bar with the plus button as its own circle beside it, like on iPhone. *(Live, 2026-11-27)*
 - **MoveTogether Wrapped**: work continued (11 changes). Not available yet; don't tell members it exists.
 - **Community poll**: A poll from the MoveTogether team can appear on Home above the Challenges board, where members vote once, can change their vote until it closes, and can add comments. *(Live, 2026-11-29)*
-- **What's New**: The What's New page for 2.3 now lists every change in that release and appears again in 2.3.2 for members who already saw it. *(Live, 2026-11-25)*
 - **Home screen**: On Android, the Home screen now matches iPhone, with a ring-colored background, pull to refresh, an inline retry banner and a Manage Mo alerts sheet. *(Live, 2026-11-25)*
 - **Support chat**: Messages you send in support chat are delivered only once, and unsent messages are kept for the next time you open the app, even after the app is closed. *(Live, 2026-11-22)*
 - **App banner**: When the app can't reach MoveTogether, a dismissible notice appears in the Home status banner and clears itself once it reconnects; the full-screen maintenance wall only appears for declared maintenance. *(Live, 2026-11-22)*
@@ -702,6 +715,17 @@ Compared against every page of docs.movetogetherfitness.com. Only features membe
   - Hit a goal in a day to flip its tile. Each tile needs its own day.
   - The first player to get a bingo wins.
   - Cards come as a quick 3x3 or a full 5x5. A game lasts 21 days at most.
+
+### Pacts
+
+- Suggested article: **Make a pact in a private competition**
+- Why: no help-centre page mentions it.
+- Facts it should state:
+  - In a private competition, a member promises the group what they'll do each week, like working out 4 days.
+  - The group sees the days they keep. On Sunday evening Coach Mo says who kept their word.
+  - Pacts are on every plan (Free, Member and Pro) and need app 2.4.0 or later.
+  - Pacts work only in private competitions. They aren't offered in public competitions, team competitions, ghost-pace races, Last One Standing, seasonal events or finished competitions.
+  - A missed day is shared with the group only if the member chooses to share and the host has call-outs on. It is never shared for members under 18 or members with no age on file.
 
 ### Possibly missing (recent live changes the help centre doesn't name)
 

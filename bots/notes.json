@@ -205,15 +205,6 @@
    "doc_title": "Create a competition cover with AI",
    "summary": "On iPhone, Create with AI is a new choice in the competition cover picker when creating or editing a competition, using a member's idea and chosen style."
   },
-  "4583": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Race recap",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, a timed story slide no longer moves on to the next slide while you are scrolling it."
-  },
   "4584": {
    "include": false
   },
@@ -4284,7 +4275,13 @@
    "summary": "The website homepage gets a New Year look and a New Year resolutions page from December 26 until the start of February."
   },
   "5422": {
-   "include": false
+   "include": true,
+   "area": "Competitions",
+   "feature": "Pacts",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Make a pact in a private competition",
+   "summary": "Pacts arrive on Android, with screens and sheets to make, edit and end a pact, plus pact rows in the competition feed and notifications that open the competition."
   },
   "5423": {
    "include": false
@@ -4342,7 +4339,9 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": false,
-   "how_to": true
+   "how_to": true,
+   "doc_title": "Make a pact in a competition",
+   "summary": "Pacts arrive on iPhone, with screens and sheets to make, edit and end a pact, plus pact rows in the competition feed and notifications that open the competition."
   },
   "5446": {
    "include": false
@@ -4418,7 +4417,9 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, a leftover end-pact question no longer shows when another Pacts sheet opens, and a German Pacts message now uses the correct apostrophe."
   },
   "5463": {
    "include": true,
@@ -4656,7 +4657,9 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Pacts sheets now open at the height of their content, and the action button is a smaller rounded button."
   },
   "5555": {
    "include": true,
@@ -4672,14 +4675,18 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, members without a pact no longer show a \"No pact yet\" line under their leaderboard row, and leaderboard scores return to full size."
   },
   "5557": {
    "include": true,
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, a member with no pact now keeps a plain leaderboard row instead of showing a \"No pact yet\" line."
   },
   "5558": {
    "include": true,
@@ -4695,21 +4702,27 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": false,
-   "how_to": true
+   "how_to": true,
+   "doc_title": "Change or end a pact",
+   "summary": "A signed pact week stands: changes to a pact start the following week, and ending a pact makes the current week its last."
   },
   "5561": {
    "include": true,
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": false,
-   "how_to": true
+   "how_to": true,
+   "doc_title": "View your pacts in a competition",
+   "summary": "On iPhone, pacts no longer appear on leaderboard rows; a Pacts row in the competition opens a new Pacts view that shows your pact."
   },
   "5564": {
    "include": true,
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Ending a pact after a pending change's start day has begun no longer loses that change."
   },
   "5566": {
    "include": false
@@ -4722,7 +4735,9 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": false,
-   "how_to": true
+   "how_to": true,
+   "doc_title": "Where you can make a pact",
+   "summary": "Pacts can only be made in private competitions; if a private competition becomes public, started pacts finish at the end of the current week and no new pacts can be made."
   },
   "5569": {
    "include": false
@@ -4732,7 +4747,9 @@
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": false,
-   "how_to": true
+   "how_to": true,
+   "doc_title": "Pacts in repeating competitions",
+   "summary": "A pact now carries over into the next round of a repeating competition."
   },
   "5572": {
    "include": false
@@ -4847,17 +4864,21 @@
   },
   "5599": {
    "include": true,
-   "area": "Social and chat",
+   "area": "Competitions",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, the Cancel change button on the Your pact card is now a full-width rounded button instead of a small bordered one."
   },
   "5600": {
    "include": true,
    "area": "Competitions",
    "feature": "Pacts",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Keep it and End it buttons on an on-hold pact and the Make a pact button are now full-width rounded buttons on iPhone and Android."
   },
   "5602": {
    "include": true,
@@ -4878,7 +4899,7 @@
    "trivial": false,
    "how_to": false,
    "doc_title": "",
-   "held_for": "Pacts"
+   "summary": "The What's New screen for the 2.4.0 update introduces Last One Standing, Move Bingo, Make a pact and the illustrated competition type picker on iPhone and Android."
   },
   "5608": {
    "include": false
