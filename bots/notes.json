@@ -1,258 +1,6 @@
 {
  "version": 2,
  "notes": {
-  "4559": {
-   "include": true,
-   "area": "Challenges and Step Goals",
-   "feature": "Personal challenges",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the Challenge tracker tells a member when missed days have put the days goal out of reach."
-  },
-  "4562": {
-   "include": true,
-   "area": "Challenges and Step Goals",
-   "feature": "Personal challenges",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, a member who has missed too many days sees a notice on their challenge tracker saying the days goal is now out of reach."
-  },
-  "4645": {
-   "include": false
-  },
-  "4646": {
-   "include": false
-  },
-  "4647": {
-   "include": false
-  },
-  "4649": {
-   "include": true,
-   "area": "Challenges and Step Goals",
-   "feature": "Challenges board",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "\"N days in a row\" challenges no longer show as done until the member has actually completed that many consecutive qualifying days."
-  },
-  "4650": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Competition notifications",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Morning competition notifications for \"starts today\", \"2 days left\" and \"last day\" now arrive on each member's own local calendar day."
-  },
-  "4651": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition details",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, competition details no longer show Finalizing a day early when the phone's timezone differs from the account's timezone."
-  },
-  "4652": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the Advent gift sheet only says a few missed days are fine when at least two spare days remain, matching Android."
-  },
-  "4653": {
-   "include": false
-  },
-  "4655": {
-   "include": true,
-   "area": "Apple Watch",
-   "feature": "Leaderboard",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Apple Watch competition leaderboards now show Sleep as hours and minutes, Distance in the watch's mi/km preference unless the host chose points, and whole points rounded like iPhone."
-  },
-  "4656": {
-   "include": true,
-   "area": "Apple Watch",
-   "feature": "Watch Compete list",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Apple Watch, the Compete list shows a public or seasonal competition as live only between the member's own local start and end times, matching iPhone."
-  },
-  "4657": {
-   "include": true,
-   "area": "Apple Watch",
-   "feature": "Leaderboard",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Apple Watch, Compete and Friends standings now refresh automatically while the page stays open."
-  },
-  "4658": {
-   "include": true,
-   "area": "Apple Watch",
-   "feature": "Countdowns",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Apple Watch, the competition countdown now ends at your own end time, so it no longer shows ended early or an extra day."
-  },
-  "4659": {
-   "include": true,
-   "area": "Apple Watch",
-   "feature": "Leaderboard",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Apple Watch, the competition podium shows tied leaders both in first place, and shows plain rows when nobody has scored yet."
-  },
-  "4660": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Limited-time events",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the goal-reach notice no longer appears for ended events or for people who left or never joined."
-  },
-  "4661": {
-   "include": true,
-   "area": "Other",
-   "feature": "Badges",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, badge images now retry loading after a brief network drop instead of staying blank."
-  },
-  "4662": {
-   "include": false
-  },
-  "4663": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Holiday app icon",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The app switches to the holiday icon during the holiday season and back to the regular icon afterwards, by itself, on iPhone and Android."
-  },
-  "4664": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition feed cards",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "A ring-completion card that fails to post to a competition feed is now retried on a later sync instead of being lost."
-  },
-  "4665": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Friends tab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, friend search shows Sent for requests you sent earlier and Accept for people who sent you a request, instead of Add."
-  },
-  "4666": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition feed cards",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "A ring closure on the last day of a repeating competition's cycle now appears in that cycle's history."
-  },
-  "4667": {
-   "include": false
-  },
-  "4668": {
-   "include": false
-  },
-  "4669": {
-   "include": false
-  },
-  "4670": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Friends tab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, friend search enables its button only for Add and Accept, and a request you just sent shows Sent."
-  },
-  "4671": {
-   "include": false
-  },
-  "4672": {
-   "include": false
-  },
-  "4673": {
-   "include": false
-  },
-  "4674": {
-   "include": false
-  },
-  "4675": {
-   "include": true,
-   "area": "Challenges and Step Goals",
-   "feature": "Personal challenges",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Understand how days count in Move ring close challenges",
-   "summary": "In personal challenges, a Move ring close day now counts only when your Move ring was closed, not for any movement recorded that day."
-  },
-  "4676": {
-   "include": false
-  },
-  "4677": {
-   "include": false
-  },
-  "4679": {
-   "include": false
-  },
-  "4680": {
-   "include": false
-  },
-  "4681": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Holiday effects",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Turn off holiday effects",
-   "summary": "On Android, Settings > Appearance has a new Holiday effects switch, on by default, so you can turn off holiday decorations and snow if you don't want them."
-  },
-  "4682": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Holiday effects",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Turn off holiday effects",
-   "summary": "On iPhone, Settings > Appearance has a new Holiday effects switch, on by default, so you can turn off holiday decorations and snow if you don't want them."
-  },
-  "4683": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Mo's Lab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Asking a person to look from Mo's Lab now shows a line in your support chat."
-  },
-  "4684": {
-   "include": false
-  },
-  "4685": {
-   "include": false
-  },
   "4686": {
    "include": true,
    "area": "Social and chat",
@@ -270,9 +18,6 @@
    "how_to": true,
    "doc_title": "Send a GIF in chat",
    "summary": "On iPhone, a GIF button in the chat composer opens a picker with search, trending, GIFs and stickers, and picking one sends it into the chat or thread."
-  },
-  "4691": {
-   "include": false
   },
   "4692": {
    "include": true,
@@ -4997,6 +4742,75 @@
    "how_to": false,
    "doc_title": "",
    "summary": "On iPhone, the Apple Health reconnect prompt is no longer lost when it is queued or skipped, and the competition card's advent door and ending-soon pill update at midnight and the 24-hour mark."
+  },
+  "5731": {
+   "include": false
+  },
+  "5732": {
+   "include": false
+  },
+  "5733": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition notifications",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Re-engagement notifications now name a public competition you can still join, with its current head count, and tapping opens that competition."
+  },
+  "5734": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Resolution Month",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Resolution Month now has its own announcement notification saying it runs all of January and that closing rings on 20 of 31 days earns the Resolution Kept 2027 badge."
+  },
+  "5736": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition details",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Change a competition's end date",
+   "summary": "When a host moves a running competition's end date earlier, points scored after the new end no longer count for any member."
+  },
+  "5737": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Referral links",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Accept a friend's referral invite",
+   "summary": "A referral link opened before installing the app now keeps its code through the install, and the app asks you to accept the invite on first launch."
+  },
+  "5740": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Join page",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, joining from a competition preview now joins the competition you previewed, even if you pasted a different code afterwards."
+  },
+  "5741": {
+   "include": true,
+   "area": "Other",
+   "feature": "Theme contrast",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, buttons, chips and bubbles that show white text on the red accent colour now use a deeper red so the text is easier to read."
+  },
+  "5742": {
+   "include": true,
+   "area": "Other",
+   "feature": "Onboarding",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, the Get Started screen in onboarding now scrolls at large accessibility text sizes, so both cards are reachable."
   }
  }
 }
