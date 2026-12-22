@@ -11,7 +11,7 @@ A difference is usually expected, and it doesn't mean MoveTogether lost your act
 
 | | Health app shows | MoveTogether counts |
 | --- | --- | --- |
-| Steps | A combined total from your phone, watch, and any connected apps | The same combined total without any source you hid, or your tracker's own count when that's higher |
+| Steps | A combined total from your phone, watch, and any connected apps | The same combined total without WHOOP or any source you hid, or your tracker's own count when that's higher |
 | Active calories | A combined total from your phone, watch, and any connected apps | One device each day, usually your chosen tracker |
 | Exercise minutes | Can include workouts from other devices and typed-in workouts | Only your tracker's workouts, never typed-in ones |
 | Steps or workouts typed in by hand | Included | Never counted |
@@ -19,9 +19,10 @@ A difference is usually expected, and it doesn't mean MoveTogether lost your act
 
 ## Steps are the health app's total
 
-Apple Health and Health Connect already combine the steps from your devices and count overlapping steps once. MoveTogether uses that combined total for Steps, so on most days your steps match the health app. They can differ when:
+Apple Health and Health Connect already combine the steps from your devices and count overlapping steps once. MoveTogether uses that combined total for Steps, so your steps are usually close to the health app's. They can differ when:
 
 - **Your tracker counted more.** MoveTogether uses your tracker's own step count when it's higher than the combined total.
+- **You wear a WHOOP.** WHOOP steps can be counted twice in the health app's total, so MoveTogether leaves them out of it. If WHOOP is your tracker, your Steps are WHOOP's own count or the total from your other devices, whichever is higher.
 - **You hid a source.** In **Settings** > **Data Sources** > **Sources by metric**, you can hide an app or device from your steps. A hide applies from the day you make it, and it can only lower your steps.
 - **Steps were typed in by hand.** The health app includes them. MoveTogether doesn't.
 - **It's today.** The health app may have readings that haven't reached MoveTogether yet.
@@ -84,7 +85,7 @@ How late a sync can still change a day:
 | Day | What a late sync can change |
 | --- | --- |
 | Today and about the two days before | Any of the day's numbers |
-| Up to about a week old | Move and Exercise can go up, never down. Steps stay as they are. |
+| Up to about a week old | Move, Exercise, and Steps can go up, never down. |
 | Older than that | Nothing, once the day has synced. It's final. |
 
 To nudge a late tracker, open its app and let it sync, then come back to MoveTogether and tap **+** > **Sync activity**.

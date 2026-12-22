@@ -35,7 +35,7 @@ MoveTogether reads up to the last 30 days from Health Connect, so older days can
 
 ## The wrong device is counting
 
-MoveTogether counts one tracker, the one you picked under **Your tracker** in **Settings** > **Data Sources**. If the page says **We're counting your Garmin, but it hasn't synced recently.**, open that tracker's app and let it sync.
+MoveTogether takes Move and Exercise from one tracker, the one you picked under **Your tracker** in **Settings** > **Data Sources**. Steps are your health app's combined total, or that tracker's own count when that's higher. If the page says **We're counting your Garmin, but it hasn't synced recently.**, open that tracker's app and let it sync.
 
 If your tracker recorded nothing for a day (say you didn't wear it), MoveTogether uses another device for that day instead of showing zero. See [my numbers don't match my tracker's app](/troubleshooting/why-numbers-differ-from-your-tracker) and [choose which tracker counts](/getting-started/primary-activity-source).
 
@@ -45,7 +45,7 @@ A day older than 7 days that never synced doesn't count toward competition point
 
 ## My steps went up and won't come down (iPhone)
 
-A later sync can lower a recent day's steps. Switching your tracker to one with a lower count, or deleting a wrong entry in Apple Health, updates that day the next time MoveTogether syncs.
+A later sync can lower a recent day's steps. Deleting a wrong entry in Apple Health, or hiding a source in **Settings** > **Data Sources** > **Sources by metric**, can bring it down the next time MoveTogether syncs. A hide applies from the day you make it, not to earlier days.
 
 This works for about two days. After that, a day is final. A day's steps also never drop to zero, so deleting the only steps entry for a day leaves its last count in place.
 
