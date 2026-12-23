@@ -22,250 +22,7 @@
   "4694": {
    "include": false
   },
-  "4703": {
-   "include": false
-  },
-  "4704": {
-   "include": false
-  },
-  "4705": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity sync",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "A stand-in step count from another source, such as the iPhone, can fill or raise a day's steps but no longer lowers a day already recorded."
-  },
-  "4706": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity sync",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Steps from a wearable that syncs late can now raise a day's step count for days up to seven days old, including in step competitions."
-  },
-  "4708": {
-   "include": false
-  },
-  "4709": {
-   "include": true,
-   "area": "Website",
-   "feature": "Social share image",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The image shown when MoveTogether links are shared is now a photo of friends laughing after a group run, with the MoveTogether logo."
-  },
-  "4710": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity sync",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "One Apple Health day value that is over its limit no longer blocks the rest of your activity from syncing."
-  },
-  "4711": {
-   "include": false
-  },
-  "4712": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, Santa Mo now peeks over the top edge of the door grid instead of leaving an empty band above it, so the grid no longer shifts."
-  },
-  "4713": {
-   "include": true,
-   "area": "Other",
-   "feature": "Image loading",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, images that fail to load now retry and reload when you return to the app."
-  },
-  "4714": {
-   "include": false
-  },
-  "4715": {
-   "include": true,
-   "area": "Other",
-   "feature": "App banner",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "When the app can't reach MoveTogether, a dismissible notice appears in the Home status banner and clears itself once it reconnects; the full-screen maintenance wall only appears for declared maintenance."
-  },
-  "4716": {
-   "include": false
-  },
-  "4717": {
-   "include": false
-  },
-  "4719": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Mo's Lab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, Mo's Lab now says Apple Health combines your devices instead of saying it adds them together."
-  },
-  "4720": {
-   "include": false
-  },
-  "4721": {
-   "include": true,
-   "area": "Other",
-   "feature": "Image loading",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, images that failed to load reload automatically when your connection comes back, instead of staying blank until you reopen the screen."
-  },
-  "4722": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition feed cards",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Workouts and goals from the last day of a finished competition cycle that sync late now appear in that cycle's competition feed."
-  },
-  "4723": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition chat",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The competition chat header image now follows the competition's cover, including when the cover is cleared or changed to a preset."
-  },
-  "4724": {
-   "include": false
-  },
-  "4725": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The Advent calendar reloads when the next day's door opens, so an open screen shows the new door even if your device is in a different time zone."
-  },
-  "4726": {
-   "include": false
-  },
-  "4727": {
-   "include": false
-  },
-  "4728": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition feed cards",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "A last day that syncs late after an evergreen competition rolls over now still gets its all-rings card and streak rows, even if you were removed for scoring nothing."
-  },
-  "4729": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Mo's Lab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the Mo's Lab screen names a device as the source of a number only when that device alone recorded it."
-  },
-  "4730": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition feed cards",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "All-rings cards that failed to post to a competition feed are now retried and delivered, even if you don't sync again."
-  },
-  "4731": {
-   "include": false
-  },
-  "4732": {
-   "include": false
-  },
-  "4733": {
-   "include": false
-  },
-  "4734": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Pace sheet",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the selected pace option stays readable on every event color."
-  },
-  "4735": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Resolution Month",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, Resolution Month's German title breaks at a syllable with a hyphen at large text sizes, and friends no longer show as having kept today after the month ends."
-  },
-  "4736": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "AI competition cover art",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, AI cover art limit messages use correct singular and plural wording, and your art session is kept when you visit the Pro screen and come back."
-  },
   "4737": {
-   "include": false
-  },
-  "4738": {
-   "include": false
-  },
-  "4746": {
-   "include": false
-  },
-  "4747": {
-   "include": false
-  },
-  "4748": {
-   "include": false
-  },
-  "4749": {
-   "include": false
-  },
-  "4750": {
-   "include": false
-  },
-  "4752": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Announcement button",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "An Updates post can carry a button that opens an event's own screen, where you join with that screen's Join control; tapping the button never joins you."
-  },
-  "4753": {
-   "include": false
-  },
-  "4754": {
-   "include": false
-  },
-  "4755": {
-   "include": false
-  },
-  "4756": {
    "include": false
   },
   "4757": {
@@ -4896,6 +4653,24 @@
   "5765": {
    "include": false
   },
+  "5766": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Use Coach Mo's weekly mix",
+   "summary": "On iPhone, Coach Mo shows a weekly mix card under the check-in message, a dot on the Mo tab, and opens on the check-in from its notification."
+  },
+  "5767": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Use Coach Mo's weekly mix",
+   "summary": "On Android, Coach Mo shows a weekly mix card under the check-in message, a dot on the Mo tab, and opens on the check-in from its notification."
+  },
   "5770": {
    "include": true,
    "area": "Other",
@@ -4917,13 +4692,37 @@
   "5772": {
    "include": false
   },
+  "5775": {
+   "include": false
+  },
   "5776": {
    "include": false
   },
   "5777": {
    "include": false
   },
+  "5778": {
+   "include": false
+  },
+  "5779": {
+   "include": true,
+   "area": "Movecoins",
+   "feature": "Movecoins",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Movecoins cash-out tiles no longer cut off their title and ready date."
+  },
   "5780": {
+   "include": false
+  },
+  "5781": {
+   "include": false
+  },
+  "5782": {
+   "include": false
+  },
+  "5783": {
    "include": false
   },
   "5785": {
@@ -4943,6 +4742,174 @@
    "how_to": true,
    "doc_title": "How Fair split group challenges set the number of teams",
    "summary": "Fair split group challenges treat people per team as a target, and the number of teams is fitted to who actually joined when the challenge starts."
+  },
+  "5787": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition details",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Competition screens and the join sheet now show how points are earned, and team races say a team's score is the average of its members' points."
+  },
+  "5788": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Challenges board",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone and Android, the Home Challenges card shows every challenge card you hold, offers a one-tap first pick, and shows today's finished cards."
+  },
+  "5789": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Challenge celebrations",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Turn off challenge celebrations",
+   "summary": "Finishing a challenge now shows a completion moment with Share, bigger moments for badge tiers, the month badge and the crown, and a Celebrations switch in Settings > Challenges."
+  },
+  "5790": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Challenges board",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Pick or swap your daily challenge",
+   "summary": "The Challenges board shows today's five cards one at a time with a thumbnail strip, lets you pick one, and Swap redraws a card."
+  },
+  "5791": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Leaderboard",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Switch the challenge leaderboard between Friends and Everyone",
+   "summary": "The challenge leaderboard has a Friends and Everyone switch with a paged friends ranking, and the month card now shows badge tiers and progress toward the next one."
+  },
+  "5792": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo's Monday weekly check-in now reaches every member instead of being cut short for some."
+  },
+  "5793": {
+   "include": false
+  },
+  "5794": {
+   "include": false
+  },
+  "5795": {
+   "include": false
+  },
+  "5796": {
+   "include": false
+  },
+  "5798": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Fair split teams",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Fair split group challenges with a people limit and team size now show the team size the host chose until teams are locked, instead of a provisional team count."
+  },
+  "5800": {
+   "include": false
+  },
+  "5803": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Challenges board",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Challenge fixes on iPhone and Android: the completion celebration only counts once it appears, the board's loading layout no longer jumps, and the pick buzz only fires for your own picks."
+  },
+  "5807": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Challenge reminders",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Turn challenge reminders on or off",
+   "summary": "Settings > Challenges has a new Challenge reminders switch for the push when you finish a challenge or are close to one, at most one a day."
+  },
+  "5809": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo's weekly check-in is now delivered even when an earlier attempt was interrupted partway, so members no longer miss it."
+  },
+  "5810": {
+   "include": false
+  },
+  "5811": {
+   "include": false
+  },
+  "5814": {
+   "include": true,
+   "area": "Movecoins",
+   "feature": "Movecoins",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Movecoins cash-out tiles keep numbers and words whole at large text sizes, and on Android the coin-shortfall label now wraps instead of being cut off."
+  },
+  "5815": {
+   "include": false
+  },
+  "5816": {
+   "include": false
+  },
+  "5818": {
+   "include": false
+  },
+  "5819": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Challenges board",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, picking a challenge no longer crashes the app, and the finished-challenge sheet opens at full height so Pick another and Share are visible."
+  },
+  "5821": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Limited-time events",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The New Year's Eve Final Push community goal rises to 75,000 calories, and Feast Burner now scores your Move calories against your own pace."
+  },
+  "5822": {
+   "include": false
+  },
+  "5823": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Limited-time events",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "German, Spanish and French members now see the updated Final Push and Feast Burner event text in their own language instead of English."
+  },
+  "5825": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Data sources",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, the Move from Apple Health sheet no longer says Steps come from your tracker, and now says only that Exercise still comes from it."
   }
  }
 }
