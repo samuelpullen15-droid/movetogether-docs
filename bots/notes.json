@@ -4,269 +4,6 @@
   "4694": {
    "include": false
   },
-  "4737": {
-   "include": false
-  },
-  "4769": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, Coach Mo notifications and Home Screen widgets show Mo's face."
-  },
-  "4851": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Streaks",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Your weekly and daily streaks no longer drop to zero around local midnight when the date is a day off."
-  },
-  "4857": {
-   "include": true,
-   "area": "Other",
-   "feature": "Text wrapping",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, text on the main screens and on friend profiles is no longer cut off at accessibility text sizes."
-  },
-  "4860": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition details",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the competition detail cover is the same height as on iPhone and holds the status pill, title and dates."
-  },
-  "4861": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition details",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the competition detail page below the cover matches iPhone: seasonal events show a short description card, and the full description sits at the top of the info sheet."
-  },
-  "4862": {
-   "include": true,
-   "area": "Other",
-   "feature": "Text wrapping",
-   "trivial": true,
-   "how_to": false,
-   "held_for": "MoveTogether Wrapped"
-  },
-  "4863": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "When Coach Mo hands you off to support, your message now goes into your open support chat instead of starting another one."
-  },
-  "4865": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Text wrapping",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, names, numbers and weekday labels in competition and recap screens no longer break mid-word at the largest accessibility text sizes."
-  },
-  "4866": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Coach Mo pauses pressure notifications for two weeks and switches to a clean tone when you tell it about a health issue in chat."
-  },
-  "4868": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Roast level",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Change how much Coach Mo swears",
-   "summary": "Members who never picked how much Mo swears now get Clean instead of Classic, including in the weekly Mo report."
-  },
-  "4869": {
-   "include": false
-  },
-  "4870": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Roast level",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone and Android, the 'How much Mo swears' picker now shows Clean for members who never chose a level."
-  },
-  "4871": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Pro, Coach Mo now saves lasting facts you mention in chat, even when phrased as a question, and tries again when a reply comes back empty."
-  },
-  "4872": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "What Coach Mo remembers on each plan",
-   "summary": "Coach Mo now remembers health limits, pregnancy and a wish for fewer numbers on every plan, and work schedule and training goal on Member and Pro."
-  },
-  "4873": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "What Mo remembers",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Delete a note Coach Mo remembers",
-   "summary": "Settings > Coach Mo has a new 'What Mo remembers' list where you can delete each note one at a time, on iPhone and Android."
-  },
-  "4875": {
-   "include": true,
-   "area": "Other",
-   "feature": "MoveTogether Wrapped",
-   "trivial": true,
-   "how_to": false
-  },
-  "4876": {
-   "include": false
-  },
-  "4877": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "What's New",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The 2.3.0 What's New screen has a new row, 'Mo remembers what matters', on iPhone and Android, in English, German, Spanish and French."
-  },
-  "4878": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Roast level",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "While a health limit or pregnancy note is active, Coach Mo keeps its language clean without changing your saved Roast intensity setting."
-  },
-  "4879": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Cycle picker",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, a recurring competition now opens on the current week after the app restarts, instead of staying on last week."
-  },
-  "4880": {
-   "include": false
-  },
-  "4881": {
-   "include": true,
-   "area": "Other",
-   "feature": "MoveTogether Wrapped",
-   "trivial": true,
-   "how_to": false
-  },
-  "4882": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "GIFs in chat",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Send a GIF in chat",
-   "summary": "Tapping a GIF in the chat picker now puts it in the message box, where you can remove it, type text and then tap send, on iPhone and Android."
-  },
-  "4883": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Coach Mo now picks up health limits, pregnancy and other personal notes that members share in German, Spanish and French, not just English."
-  },
-  "4884": {
-   "include": false
-  },
-  "4886": {
-   "include": true,
-   "area": "Other",
-   "feature": "MoveTogether Wrapped",
-   "trivial": true,
-   "how_to": false
-  },
-  "4888": {
-   "include": false
-  },
-  "4889": {
-   "include": false
-  },
-  "4890": {
-   "include": false
-  },
-  "4891": {
-   "include": false
-  },
-  "4892": {
-   "include": false
-  },
-  "4893": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Coach Mo intro sheet's close button stays pinned while scrolling, and on both apps its Mo's Lab text now points to Investigate activity on Home."
-  },
-  "4895": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The 25 Days of Christmas present is now a rendered 3D wrapped gift with a redone unwrap animation on iPhone and Android."
-  },
-  "4896": {
-   "include": false
-  },
-  "4897": {
-   "include": false
-  },
-  "4898": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The Advent present unwrap animation looks smoother on iPhone and Android, with snow on the lid, a matched lid lift and a solid tear crossfade."
-  },
-  "4900": {
-   "include": true,
-   "area": "Website",
-   "feature": "Website homepage",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Website headers fit the screen better, the Android page's top section now focuses on Google Play, and small text labels are larger."
-  },
   "4901": {
    "include": true,
    "area": "Seasonal events",
@@ -4603,8 +4340,7 @@
    "area": "Website",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "5846": {
    "include": true,
@@ -4630,6 +4366,15 @@
   "5851": {
    "include": false
   },
+  "5855": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Mo's Lab",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Check why your activity looks wrong",
+   "summary": "Help now asks \"What's going on?\" and sends activity problems to Mo's Lab, which shows the cause, both numbers and what happens next."
+  },
   "5856": {
    "include": false
   },
@@ -4638,6 +4383,42 @@
   },
   "5858": {
    "include": false
+  },
+  "5859": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Mo's Lab",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "When the numbers match but you disagree, Mo's Lab asks where you saw the other number and what you wore, then explains the difference."
+  },
+  "5860": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Mo's Lab",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Get your tracker's activity onto your phone",
+   "summary": "Mo's Lab now offers \"Show me how\" steps for getting your tracker's activity onto your phone, then lets you check again."
+  },
+  "5861": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Mo's Lab",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Check a missing workout with Mo's Lab",
+   "summary": "Mo's Lab checks a day's workouts one by one against what MoveTogether holds and says what became of each."
+  },
+  "5862": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Mo's Lab",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Check a day's activity with Mo's Lab",
+   "summary": "Mo's Lab now lists today and the 7 days before with MoveTogether's number for each, and tapping a day starts the check."
   },
   "5863": {
    "include": true,
@@ -4648,11 +4429,311 @@
    "doc_title": "",
    "summary": "Buttons on iPhone and Android are now fully rounded capsules, and the Discover \"New competition\" button label wraps instead of being cut off."
   },
+  "5864": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Mo's Lab",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Check a missing workout with Mo's Lab",
+   "summary": "Mo's Lab can now check a day's workouts, resending them and showing what became of each, such as already here, added now or still missing."
+  },
+  "5865": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Mo's Lab",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Mo's Lab asks whether you took a trip when you say a number should be higher and that day was synced from two time zones."
+  },
+  "5866": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Mo's Lab",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "When you say a number should be higher, Mo's Lab can ask whether you changed time zones, and a failed workout sync now says it didn't go through."
+  },
   "5867": {
    "include": false
   },
   "5868": {
    "include": false
+  },
+  "5869": {
+   "include": true,
+   "area": "Other",
+   "feature": "MoveTogether Wrapped",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": ""
+  },
+  "5870": {
+   "include": true,
+   "area": "Other",
+   "feature": "MoveTogether Wrapped",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": ""
+  },
+  "5871": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo's pushes stop using \"bestie\" and other pet names or slang words for a friend, in every voice and language."
+  },
+  "5872": {
+   "include": false
+  },
+  "5873": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo's push notifications now call you \"you\" instead of sometimes using a made-up name."
+  },
+  "5874": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo no longer sends push notifications that contain his planning notes instead of a message, and German, Spanish and French pushes arrive in the member's language."
+  },
+  "5875": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo's activity push notifications now arrive in Spanish, French or German for members using those languages, instead of mostly in English."
+  },
+  "5876": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Holiday effects",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Turn off holiday effects",
+   "summary": "Settings > Appearance shows \"Holiday effects\" only while a seasonal effect is running, and its description says what it controls."
+  },
+  "5877": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "MoveTogether Wrapped",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": ""
+  },
+  "5878": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "MoveTogether Wrapped",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": ""
+  },
+  "5879": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Morning Brief",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Morning Brief push now says how many rings you closed yesterday, and it isn't sent to members who haven't opened the app in 14 days."
+  },
+  "5880": {
+   "include": false
+  },
+  "5881": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "MoveTogether Wrapped",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": ""
+  },
+  "5882": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "MoveTogether Wrapped",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": ""
+  },
+  "5884": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Activity charts",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The cards on the Activity page no longer have a thin coloured band along their top edge."
+  },
+  "5885": {
+   "include": false
+  },
+  "5887": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Limited-time events",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Event and competition cards show their full description instead of cutting it off with an ellipsis, in every language and text size."
+  },
+  "5888": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Challenge celebrations",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, the finished-challenge sheet now opens tall enough to show everything, including Share and the note about turning celebrations off in Settings."
+  },
+  "5889": {
+   "include": false
+  },
+  "5890": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Activity charts",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Read your Activity page trends",
+   "summary": "The Activity page now shows a sentence on how your day went, workouts in one card, and trends summarising how each period went; Coach Mo card comes to Android."
+  },
+  "5891": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Mo's Lab",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Asking a person to look at the same day and activity again adds to your existing support conversation instead of opening a second one."
+  },
+  "5892": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Mo's Lab",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "If you already asked a person about a day and metric in Mo's Lab, it now shows that and offers a button to open the conversation."
+  },
+  "5894": {
+   "include": false
+  },
+  "5895": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Activity sync",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "A single day-long tracker workout no longer turns into a whole day of Exercise minutes, and a day's Exercise minutes are held to 16 hours."
+  },
+  "5897": {
+   "include": false
+  },
+  "5899": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Official challenges",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Join the next official goal",
+   "summary": "A live official goal you haven't joined now shows its full standings read-only, with a way to join the next one."
+  },
+  "5900": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Mo's Lab",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Mo's Lab no longer offers days from before you joined while numbers load, fixes \"1 workouts\" wording, and on Android opens your tracker's app when installed."
+  },
+  "5901": {
+   "include": false
+  },
+  "5903": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Limited-time events",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The eight January to April 2027 events now appear in German, Spanish and French on iPhone, Apple Watch and Android."
+  },
+  "5905": {
+   "include": false
+  },
+  "5906": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Limited-time events",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Event cards show whole status labels and titles without broken words, and some German, French and Spanish event wording is improved."
+  },
+  "5907": {
+   "include": false
+  },
+  "5908": {
+   "include": false
+  },
+  "5910": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Official challenges",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "At large text sizes, each participant's state in an official goal's standings now sits under their name, so names and step counts stay readable."
+  },
+  "5914": {
+   "include": false
+  },
+  "5915": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Personal challenges",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, a weekly step total goal now shows as a personal challenge instead of opening as a ranked competition."
+  },
+  "5917": {
+   "include": false
+  },
+  "5920": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Mo's Lab",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Sending the same \"Ask about this\" report from Mo's Lab twice in one day opens your existing support conversation instead of posting it again."
+  },
+  "5923": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Friends tab",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Moving now list on the Friends tab shows the same last-active time as a friend's profile, so the two no longer disagree."
   }
  }
 }
