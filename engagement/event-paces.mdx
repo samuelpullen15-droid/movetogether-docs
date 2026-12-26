@@ -26,7 +26,8 @@ When you tap **Join Event** on a paced event, MoveTogether looks at your last 28
 - **With Coach Mo:** the sheet reads **Mo picked Steady for you** (or another pace), with a short reason and a tip for a good day.
 - **If you turned off Coach Mo's use of your fitness data:** you get **Your suggested pace: Steady** (or another pace) with a plain reason, such as your typical day's steps. This setting is **Personalize Coach with my fitness data** in **Settings** > **Privacy Settings**.
 - **If you have fewer than 7 active days:** you start at **Easy**.
-- **If you joined a levelled event early, with little history:** your pace is checked again the day before the event starts, and you can be moved up to a harder pace when your history supports it.
+- **The day before a Competition starts:** everyone's pace is worked out again from the last 28 days. If your recent activity supports a harder pace than the one you have, you move up to it and get a notification.
+- **If you joined a Challenge early, with little history:** your pace is checked again the day before it starts, and you can be moved up to a harder pace when your history supports it.
 - **If the suggestion takes too long:** you see **Pick your pace** and choose yourself.
 
 Tap **Join at Easy**, **Join at Steady**, or **Join at Strong** to join.
@@ -59,8 +60,8 @@ In a paced seasonal Competition, you race your own target, not other people's ra
 - **Your leaderboard number** is your average day so far, as a percent. A day with no activity counts as 0%.
 - **Boosts and 2x days don't apply** to paced days.
 - **You only see your own raw numbers.** Other people's steps or calories stay hidden. Your own days are in the **Your days** card, for example **Tuesday · 9,000 steps · 150% (max for the day 🔥)**.
-- **Your floor is set when you join.** You can keep your pace or go harder, but never easier than your floor.
-- **Changing pace re-scores every day so far** at the new target, so your score can go down. You're asked to confirm first.
+- **Your floor is the easiest pace you can race.** It's the hardest pace whose daily target your typical day reaches at least 80% of. For example, with a typical day of 5,200 steps, your floor is Steady (6,000). You can always go harder. Your floor can rise the day before the event starts, or when you move up during it. It never drops.
+- **Changing pace yourself re-scores every day so far** at the new target, so your score can go down. You're asked to confirm first.
 - **Ties:** the person with more days at 100% or more wins. If still tied, whoever went furthest past their target.
 
 **Example:** You race at Steady (6,000 steps) in a 3-day Competition.
@@ -73,13 +74,23 @@ In a paced seasonal Competition, you race your own target, not other people's ra
 
 Your leaderboard number is the average: (150 + 50 + 150) ÷ 3 = about 117%. Someone at Strong who walks 10,000 steps every day scores 100% each day, so you'd be ahead.
 
-## From day 3 in a Competition
+## Moving up during a Competition
 
-From a seasonal Competition's third day, MoveTogether checks once whether your pace is too easy. If your typical event day so far already meets the next pace's target, you move up one pace. You never move down.
+If you go well past your target 3 days in a row, you can move up one pace. Two things must be true of those 3 days:
 
-- You get a notification such as **Mo moved you up to Steady. You're crushing it 🔥**.
-- Your floor rises to the new pace, and every day so far is re-scored.
-- One-day events never reach day 3, so they aren't checked.
+- Each day is at 130% or more of your own target.
+- Together they average at least 90% of the next pace's target.
+
+When you move up:
+
+- **Your new pace starts the next day.** Your earlier days keep their scores.
+- You get a notification that morning, such as **You're on Steady from today. You've been going well past your Easy target. Your earlier days keep their scores.**
+- Your floor rises to the new pace. Leaving and rejoining the event doesn't lower it.
+- You can move up again after 3 more days at the new pace.
+
+You never move down on your own. In an event of 3 days or fewer, nobody moves up this way.
+
+**Example:** You race a steps Competition at Easy (3,000 steps) and walk 5,500 steps on Monday, Tuesday, and Wednesday. Each day is above 130% of your target, and 5,500 is above 90% of Steady's 6,000. From Thursday you race at Steady. Monday to Wednesday still count at your Easy target.
 
 A seasonal Challenge doesn't move you up on its own. You can still choose a harder pace in **Your pace**. See [Paces in a Challenge](#paces-in-a-challenge).
 
@@ -90,7 +101,7 @@ If you joined an upcoming paced event, open it to see the same **Your pace** pan
 ## Something not right?
 
 - **A day didn't count.** Check your pace's target in the **Your pace** panel. If you moved up, earlier days are checked at the new target.
-- **You can't pick an easier pace.** In a Challenge, easier paces lock from day 2. In a Competition, you can't go below the floor set when you joined.
-- **Your pace changed by itself.** In a Competition, the check from day 3 can move you up one pace. In a Challenge, you move up only when you choose a harder pace.
+- **You can't pick an easier pace.** In a Challenge, easier paces lock from day 2. In a Competition, you can't go below your floor.
+- **Your pace changed by itself.** In a Competition, you can be moved up the day before it starts, or during it after 3 strong days in a row. In a Challenge, you move up only when you choose a harder pace.
 
 For event formats and badges, see [Join seasonal events](/engagement/seasonal-events). If something still looks wrong, send the event name, your pace, and the date through the [in-app support chat](/troubleshooting/contact-support).
