@@ -1,87 +1,6 @@
 {
  "version": 2,
  "notes": {
-  "4946": {
-   "include": true,
-   "area": "Other",
-   "feature": "Welcome sheet",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The welcome tour now says to open the Mo tab to start a conversation, and Android text and translations match iPhone."
-  },
-  "4947": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo in your races",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the race target card and sheet now look like iPhone's, with a target tile, progress bar, radio options, a close button and a note on when you can change it."
-  },
-  "4952": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "All Events",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iOS, the All Events screen has a new look with a featured event card, a Live now row, a Coming up list and a Past events section."
-  },
-  "4953": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "All Events",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the All Events screen is refreshed with a spotlight card, a Live now carousel, a Coming up list and a collapsible Past events section."
-  },
-  "4956": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Delete everything Coach Mo knows about you",
-   "summary": "Coach Mo settings are reorganised on iPhone and Android, with a weekly usage card, a Suggested follow-ups switch and a Delete everything Mo knows option."
-  },
-  "4964": {
-   "include": true,
-   "area": "Other",
-   "feature": "Android look",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, Home cards use the same frosted material over the background as on iPhone, and the reading tiles and Challenges card match iPhone."
-  },
-  "4965": {
-   "include": false
-  },
-  "4966": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iOS, Coach Mo's peeks and moves no longer pause the music or podcast you are playing."
-  },
-  "4968": {
-   "include": false
-  },
-  "4969": {
-   "include": true,
-   "area": "Other",
-   "feature": "What's New",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the 2.3 What's New page now matches iPhone, with matching row icons, text sizes, spacing and close button."
-  },
-  "4970": {
-   "include": false
-  },
   "4971": {
    "include": true,
    "area": "Coach Mo",
@@ -90,192 +9,6 @@
    "how_to": true,
    "doc_title": "Use the Coach Mo + menu and reply modes",
    "summary": "Coach Mo's message box gains a + menu with quick starts and a roast switch, and Pro members can pick a default reply mode."
-  },
-  "4972": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Data sources",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, one invalid Health Connect record no longer stops hand-typed entries from being excluded from steps and calories on your other days."
-  },
-  "4973": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Holiday app icon",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the holiday launcher icon now shows the full holiday artwork, matching iPhone, with its own background and themed version."
-  },
-  "4974": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "What's New",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the profile-setup step after an update now opens in the same rounded sheet as What's New, as on iOS."
-  },
-  "4976": {
-   "include": true,
-   "area": "Other",
-   "feature": "Card material",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, cards over a coloured background now match the iOS frosted-glass look more closely."
-  },
-  "4977": {
-   "include": true,
-   "area": "Other",
-   "feature": "Action buttons",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the main call-to-action buttons are now taller, matching the height of their iOS versions."
-  },
-  "4978": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Limited-time events",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the All Events screen adds you to the joined count once you join, and an \"Already joined\" response now turns the button to Open."
-  },
-  "4979": {
-   "include": false
-  },
-  "4980": {
-   "include": true,
-   "area": "Other",
-   "feature": "Tab backgrounds",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the coloured background wash at the top of tabs now blends like iOS, and cards over it match iOS colours more closely."
-  },
-  "4981": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Toggle switches",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, every toggle switch is now drawn in the iOS style instead of the Material style."
-  },
-  "4982": {
-   "include": false
-  },
-  "4983": {
-   "include": true,
-   "area": "Other",
-   "feature": "Paywall",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, upgrade sheet headings now break into lines the same way as on iOS, including after hyphens."
-  },
-  "4984": {
-   "include": true,
-   "area": "Other",
-   "feature": "Action buttons",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, main buttons in settings, onboarding and Coach Mo sheets are now the same height as their iOS versions."
-  },
-  "4985": {
-   "include": true,
-   "area": "Other",
-   "feature": "Card shadows",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the standard card shadow is now wider and softer to match iOS."
-  },
-  "4986": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Tab backgrounds",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Social and Profile tabs now have the same coloured background wash at the top as on iOS."
-  },
-  "4988": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Friends tab",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Social tab is now one screen with a Chats strip on the Feed and a Social back button on Chats, replacing the Feed and Chats picker."
-  },
-  "4989": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Profile header",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Profile header now shows your avatar beside Friends, Badges and Week streak counts, as on iOS."
-  },
-  "4990": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Race recap",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the race recap story's Close button and header row match iOS, and the Coach Mo card on the debrief slide uses the same spacing."
-  },
-  "4992": {
-   "include": true,
-   "area": "Other",
-   "feature": "Text wrapping",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, headings and short texts now break into lines the same way as on iOS."
-  },
-  "4993": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Profile header",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, long names, usernames and counts in the profile header shrink to fit before being cut off, and the name and chip mirror in right-to-left languages."
-  },
-  "4994": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Toggle switches",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, pressing a toggle row in settings now shows the glass press effect on its switch."
-  },
-  "4995": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Android look",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Settings Subscription screen gets a new navigation bar, plan crests and rows that look like iPhone's, and Settings section headers are smaller."
-  },
-  "4996": {
-   "include": true,
-   "area": "Other",
-   "feature": "Bottom sheets",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, sheets that open only partway now float as a rounded card, like on iPhone."
   },
   "4998": {
    "include": true,
@@ -286,60 +19,6 @@
    "doc_title": "",
    "summary": "On Android, the bottom tab bar is now a floating glass bar with the plus button as its own circle beside it, like on iPhone."
   },
-  "4999": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Profile cover",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Change your profile background photo",
-   "summary": "On Android, your profile's cover band is shorter and has an edit pencil for changing or removing your background photo."
-  },
-  "5000": {
-   "include": false
-  },
-  "5001": {
-   "include": false
-  },
-  "5002": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Data sources",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Connect Health Connect on Android",
-   "summary": "On Android, Home shows a compact card asking you to allow activity and steps, in place of the rings, until Health Connect is connected."
-  },
-  "5003": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Android look",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, cards on the Compete tab use the same frosted material over the background as on iPhone."
-  },
-  "5004": {
-   "include": false
-  },
-  "5005": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Android look",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Share and Settings buttons on your profile sit together in a glass-style capsule, like on iPhone."
-  },
-  "5006": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Race recap",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the race recap story's slides, including the podium, award medals, headlines, avatars and charts, look like they do on iPhone."
-  },
   "5007": {
    "include": true,
    "area": "Competitions",
@@ -349,15 +28,6 @@
    "doc_title": "",
    "summary": "On Android, the invite preview has a frosted panel over the cover photo, with the Decline button and info chips styled like iPhone's."
   },
-  "5008": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, Mo's peek position is adjusted to sit closer to where it appears on iPhone."
-  },
   "5009": {
    "include": true,
    "area": "Activity and trackers",
@@ -366,57 +36,6 @@
    "how_to": false,
    "doc_title": "",
    "summary": "On Android, the Home streak week strip markers, the Challenges heading chevron and the badge art now match iPhone."
-  },
-  "5010": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Badges",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the featured badge pill on profiles shows the badge's icon glyph instead of its artwork, for the flame and a few other badges."
-  },
-  "5011": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition details",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the competition info sheet opens at medium height and can be dragged up to full screen, like on iPhone."
-  },
-  "5013": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Friends tab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "A friend you remove now disappears from your friends list straight away instead of reappearing for up to a minute."
-  },
-  "5014": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Past Coach Mo conversations reopen again on Android instead of showing a load error."
-  },
-  "5015": {
-   "include": false
-  },
-  "5016": {
-   "include": false
-  },
-  "5017": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Overtake notifications",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "\"Passed you\" notifications and the follow-up taunt suggestions are paused in today's Turkey Trot until midnight Pacific."
   },
   "5019": {
    "include": true,
@@ -4336,6 +3955,15 @@
    "doc_title": "",
    "summary": "A single day-long tracker workout no longer turns into a whole day of Exercise minutes, and a day's Exercise minutes are held to 16 hours."
   },
+  "5896": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Activity rings",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Workouts of 12 hours or more no longer count toward Exercise minutes, so the Exercise ring shows the right number on iPhone and Android."
+  },
   "5897": {
    "include": false
   },
@@ -4359,6 +3987,15 @@
   },
   "5901": {
    "include": false
+  },
+  "5902": {
+   "include": true,
+   "area": "Apple Watch",
+   "feature": "Data sources",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, calories that another wearable measured while the Apple Watch was off can count toward Move, and Home never shows less than the server's Move."
   },
   "5903": {
    "include": true,
@@ -4387,6 +4024,9 @@
   "5908": {
    "include": false
   },
+  "5909": {
+   "include": false
+  },
   "5910": {
    "include": true,
    "area": "Challenges and Step Goals",
@@ -4410,6 +4050,24 @@
   },
   "5917": {
    "include": false
+  },
+  "5918": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Mo's Lab",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Mo's Lab explains when a Move day is higher because another device recorded calories while the Apple Watch was off."
+  },
+  "5919": {
+   "include": true,
+   "area": "Apple Watch",
+   "feature": "Data sources",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Data Sources says that when Move comes from your Apple Watch, it can also count calories a supported wearable recorded while the watch was off."
   },
   "5920": {
    "include": true,
@@ -4609,6 +4267,24 @@
    "doc_title": "",
    "summary": "On iPhone, competition info, What's New and other sheets now close with one shared close button at the top left, which stays reachable on competition info."
   },
+  "5948": {
+   "include": true,
+   "area": "Other",
+   "feature": "Bottom sheets",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, forms with typed text no longer close when you swipe down, and VoiceOver now announces which choice is selected."
+  },
+  "5949": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Settings",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Tapped notifications open correctly over the Profile sheet on iPhone, unsaved profile edits ask \"Discard changes?\", and Privacy and Notifications settings keep showing their last confirmed values while refreshing."
+  },
   "5950": {
    "include": true,
    "area": "Other",
@@ -4657,6 +4333,15 @@
    "doc_title": "Why Coach Mo is sending fewer notifications",
    "summary": "After 20 Mo pushes in a row go unopened, Coach Mo sends only your best moments, such as closed rings or streak milestones, until you open one."
   },
+  "5956": {
+   "include": true,
+   "area": "Other",
+   "feature": "Navigation bar",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, lists keep your place when you go back or switch tabs, and competition History on both apps shows Couldn't load with Retry when it fails."
+  },
   "5957": {
    "include": true,
    "area": "Profile, settings and notifications",
@@ -4665,6 +4350,15 @@
    "how_to": false,
    "doc_title": "",
    "summary": "On iPhone, signing in no longer replaces your display name, and on Android the sign-in buttons work again after you close the Apple sign-in tab."
+  },
+  "5958": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Streak strip",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Challenge and streak labels are clearer, the streak info explains that a day counts with 30 exercise minutes or any workout, and loaded badges stay on screen when a reload fails."
   },
   "5959": {
    "include": true,
@@ -4716,6 +4410,18 @@
    "how_to": false,
    "doc_title": "",
    "summary": "Members with no friends now get friend suggestions from people in competitions they share."
+  },
+  "5966": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Today challenge",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "When all 4 daily challenge picks are used, both apps say \"No picks left today. More tomorrow.\" and turn off Pick, instead of refusing the tap."
+  },
+  "5967": {
+   "include": false
   },
   "5968": {
    "include": true,
@@ -4774,6 +4480,15 @@
   "5976": {
    "include": false
   },
+  "5978": {
+   "include": true,
+   "area": "Other",
+   "feature": "Home screen",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Home shows \"Couldn't load\" with a Retry button when a section fails to load, and lists Active Competitions directly after the streak card."
+  },
   "5980": {
    "include": true,
    "area": "Activity and trackers",
@@ -4792,6 +4507,9 @@
    "doc_title": "",
    "summary": "On iPhone, Activity keeps workouts with their day, and failed history reads, incomplete backfills and failed Apple Health connections now show clear messages instead of failing silently."
   },
+  "5982": {
+   "include": false
+  },
   "5984": {
    "include": true,
    "area": "Competitions",
@@ -4800,6 +4518,15 @@
    "how_to": false,
    "doc_title": "",
    "summary": "On iPhone, a failed Accept says why and a typed code previews the competition before joining; on both apps, invitations now appear above \"No competitions yet\"."
+  },
+  "5985": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Set your goal with Coach Mo",
+   "summary": "Coach Mo opens with a line about your day, asks once what you're working toward, and lets you add or edit that goal in What Mo remembers."
   },
   "5986": {
    "include": false
@@ -4812,6 +4539,15 @@
    "how_to": false,
    "doc_title": "",
    "summary": "On Android, the app opens straight to your tabs using your saved profile while account checks run, including with no signal if the last check passed."
+  },
+  "5988": {
+   "include": true,
+   "area": "Other",
+   "feature": "Offline notice",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "When the phone loses signal, a line above the tab bar says \"You're offline. Showing what we last loaded.\", and content reloads when the signal returns."
   },
   "5990": {
    "include": true,
@@ -4833,6 +4569,15 @@
    "how_to": false,
    "doc_title": "",
    "summary": "On Android, Home opens showing what you last saw, then updates in place as fresh information loads."
+  },
+  "5993": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Home screen",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Home opens showing what you last saw, then updates in place."
   },
   "5994": {
    "include": false
@@ -4857,6 +4602,15 @@
    "how_to": false,
    "doc_title": "",
    "summary": "After joining an upcoming competition, its page keeps the lineup, countdown and other details, and adds \"You're in!\" and Invite friends."
+  },
+  "6004": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Today challenge",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone and Android, a challenge you pick turns over to \"It's yours\" and shrinks into its row in Active, and Pick and Swap keep their size while loading."
   },
   "6005": {
    "include": true,
@@ -4891,11 +4645,38 @@
    "doc_title": "Share a competition invite link",
    "summary": "Competition pages now offer a Share invite link button, show \"Couldn't load standings\" with Try again when standings fail, and support pull to refresh on Android."
   },
+  "6016": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Remove a pending competition invite",
+   "summary": "Friends with an unanswered invite show as \"Invited\" in the invite sheet, and hosts can remove a pending invite from its row menu."
+  },
+  "6017": {
+   "include": true,
+   "area": "Other",
+   "feature": "Support chat",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, tapping Help opens a connecting screen right away, and if the chat can't connect you get Try again, Email us, Help Center and Close options."
+  },
   "6018": {
    "include": false
   },
   "6020": {
    "include": false
+  },
+  "6021": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Resend a failed message to Coach Mo",
+   "summary": "A failed message to Coach Mo now shows a Try again button that resends the same message when the first try was not charged."
   },
   "6023": {
    "include": true,
@@ -4936,6 +4717,15 @@
   "6036": {
    "include": false
   },
+  "6038": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Activity rings",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Home shows your activity rings from the phone's own numbers without waiting for the upload to finish."
+  },
   "6039": {
    "include": false
   },
@@ -4960,10 +4750,22 @@
    "doc_title": "Open the group chat for an official challenge",
    "summary": "Members who joined an official goal can open its group chat from the goal's page, both before it starts and while it runs."
   },
+  "6043": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Cheers",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Cheer friends in an upcoming competition",
+   "summary": "Members in an upcoming competition can cheer each other from its lineup, with a limit of two cheers a day per person."
+  },
   "6044": {
    "include": false
   },
   "6045": {
+   "include": false
+  },
+  "6046": {
    "include": false
   },
   "6047": {
@@ -5049,8 +4851,7 @@
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "6067": {
    "include": false
@@ -5084,6 +4885,9 @@
    "how_to": false,
    "doc_title": "",
    "summary": "When the app can't read your ring goals during a sync, it no longer sends Rings Closed notifications or posts about closed rings."
+  },
+  "6072": {
+   "include": false
   },
   "6073": {
    "include": false
@@ -5159,8 +4963,7 @@
    "area": "Other",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "6092": {
    "include": true,
@@ -5179,6 +4982,627 @@
    "how_to": false,
    "doc_title": "",
    "summary": "After a competition ends, a day that failed to save during your first sync is retried on the next sync instead of being left out of your score."
+  },
+  "6097": {
+   "include": false
+  },
+  "6098": {
+   "include": false
+  },
+  "6099": {
+   "include": false
+  },
+  "6100": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Log weight",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Log your weight",
+   "summary": "On iPhone, week strip days that haven't loaded show a dashed circle instead of empty rings, and Log weight now accepts 20 to 1,500 lb (10 to 680 kg)."
+  },
+  "6101": {
+   "include": false
+  },
+  "6102": {
+   "include": false
+  },
+  "6103": {
+   "include": false
+  },
+  "6106": {
+   "include": false
+  },
+  "6107": {
+   "include": false
+  },
+  "6108": {
+   "include": false
+  },
+  "6109": {
+   "include": false
+  },
+  "6110": {
+   "include": false
+  },
+  "6111": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Reporting messages",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, if reporting a chat message fails, the sheet stays open and an alert says the report couldn't be sent, so you can try again."
+  },
+  "6112": {
+   "include": false
+  },
+  "6113": {
+   "include": false
+  },
+  "6114": {
+   "include": false
+  },
+  "6115": {
+   "include": true,
+   "area": "Other",
+   "feature": "Screen share",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "When a support screen share ends on its own, for example if support doesn't join within 3 minutes, it now ends cleanly and on Android the banner goes away."
+  },
+  "6116": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, a memory Coach Mo couldn't delete comes back with an error message, and on Android deleting all chats while Mo replies now shows an error."
+  },
+  "6117": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Watching a rewarded ad now gives one Coach Mo message you can actually send, including for a Free member whose paid plan lapsed with a high message count."
+  },
+  "6120": {
+   "include": false
+  },
+  "6121": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Create competition",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Create shows as submitting right after the tap, the form can't be closed while the competition is being created, and cancelling the fair-play reminder gives the form back."
+  },
+  "6122": {
+   "include": false
+  },
+  "6123": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Badges",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "A streak badge that failed to save is now granted on the next refresh instead of being lost."
+  },
+  "6124": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Results page",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "When a group goal's progress can't be read at the end of a competition, the result is announced later instead of wrongly saying the group missed it."
+  },
+  "6125": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "If the competition can't be loaded, accepting an invitation now shows an error and the invitation stays pending so you can try again."
+  },
+  "6126": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Competition chat",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "In competitions with more than 1,000 members, everyone now keeps access to the competition chat instead of some members being removed or the chat failing to open."
+  },
+  "6127": {
+   "include": true,
+   "area": "Website",
+   "feature": "Support chat",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On the website, messages you haven't sent yet stay with their conversation when you open another one, and show as sending or failed with Retry when you return."
+  },
+  "6128": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Limited-time events",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "A late watch sync or corrected value for a seasonal event day you were already credited for is now stored and counts, whether it goes up or down."
+  },
+  "6129": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Scoring changes",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Change the scoring of a competition",
+   "summary": "Accepting a scoring change only works while a competition is running; after it ends you see a message that scoring can only be changed during a running competition."
+  },
+  "6130": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Friend profile",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, a failed friendship check no longer makes a friend look like a stranger; a failed first load shows Try again instead."
+  },
+  "6132": {
+   "include": false
+  },
+  "6135": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, the date on each Coach Mo memory now shows the day it was saved instead of one day early in time zones west of UTC."
+  },
+  "6137": {
+   "include": false
+  },
+  "6139": {
+   "include": false
+  },
+  "6140": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Compete tab",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, tapping the Compete tab while you are already on it scrolls back to the top, as it does on iPhone."
+  },
+  "6141": {
+   "include": true,
+   "area": "Website",
+   "feature": "Sign out",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "In the portal, signing out with no network now stays on the page and shows a \"You're still signed in\" dialog with Try again, instead of going to sign-in."
+  },
+  "6142": {
+   "include": false
+  },
+  "6143": {
+   "include": false
+  },
+  "6146": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Streak strip",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, the Home streak strip shows today as not loaded until the week's days are read, and a poll stays on the page when refreshing it fails."
+  },
+  "6147": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Activity sync",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, open standings, Compete, competition pages and the Advent calendar read again after a sync that partly failed, while \"Sync Complete\" still shows only for a sync that worked."
+  },
+  "6148": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Friend profile",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, a friend profile says when a refresh failed and offers Try again, tapping the Social tab again returns to the top, and failed Remove or Block alerts are reworded."
+  },
+  "6149": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Cheers",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The \"cheers left\" count under a cheer button now comes from the server and stays with your account after relaunch or sign-out, and Android lineup cheers now vibrate."
+  },
+  "6150": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo memories are now dated by your own day instead of the UTC day, so a memory saved in the evening no longer shows tomorrow's date."
+  },
+  "6151": {
+   "include": false
+  },
+  "6152": {
+   "include": false
+  },
+  "6153": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Friend profile",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, a friend's profile shows a \"Couldn't refresh just now\" note when pull to refresh fails, and a failed Remove or Block shows a simpler \"Try again in a moment\" message."
+  },
+  "6156": {
+   "include": false
+  },
+  "6158": {
+   "include": false
+  },
+  "6160": {
+   "include": false
+  },
+  "6161": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Leaderboard",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Leaderboards no longer keep a failed load, and Coach Mo and support now state the same rank the app shows."
+  },
+  "6162": {
+   "include": false
+  },
+  "6163": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition details",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Change a competition's dates",
+   "summary": "Editing a competition's dates now follows the same rules as creating one, and failed loads show an error you can retry instead of \"invite only\" or an empty list."
+  },
+  "6164": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Morning Brief",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Morning Brief counts competition days from your own date, ranks you from all your scores, is not built when data fails to load, and Mo's note no longer reads \"undefined\"."
+  },
+  "6165": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Competition notifications",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Spark pushes no longer repeat after a failed check, seasonal event milestone pushes respect your competition push setting, and new-badge pushes use your own day."
+  },
+  "6166": {
+   "include": false
+  },
+  "6167": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Friends tab",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Friends, invitations, medals and the weekly recap now show an error you can retry instead of empty rings, an empty inbox, fewer medals or a week of zeros when loading fails."
+  },
+  "6168": {
+   "include": true,
+   "area": "Website",
+   "feature": "Portal dashboard",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The portal's weekly report shows correct dates, the league tier ladder is readable, screen sharing explains connection failures, and unread support replies stay unread until opened."
+  },
+  "6169": {
+   "include": false
+  },
+  "6170": {
+   "include": false
+  },
+  "6171": {
+   "include": false
+  },
+  "6174": {
+   "include": true,
+   "area": "Website",
+   "feature": "Website homepage",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The website now says a streak freeze comes with every 7 days of day streak, league weeks end at midnight your time, and sleep scores in Sleep competitions."
+  },
+  "6175": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo says what he could not read instead of calling it empty, and judges each Advent door by that door's own rule."
+  },
+  "6176": {
+   "include": false
+  },
+  "6177": {
+   "include": false
+  },
+  "6178": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo understands the alert phrases he teaches in Spanish, French and German, stops asking for unmentioned plan dates, and keeps common injuries."
+  },
+  "6179": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Badges",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Competition win credit now follows the final result, so winning team members are credited, and Early Bird and Night Owl badges use your local workout times."
+  },
+  "6180": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition notifications",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Members no longer get \"X passed you\" notifications after everyone agrees to a new scoring mode, and reminder nudges now go out during daytime hours in more time zones."
+  },
+  "6181": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Badges",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "A streak milestone is announced once instead of on several days, and a failed read no longer shows an earned badge as locked or a ring as closed."
+  },
+  "6182": {
+   "include": false
+  },
+  "6183": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Create competition",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, competition creation keeps the current cover when a photo can't be read, shows Captain draft on the Teams row, and applies a longer length."
+  },
+  "6184": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Captain draft",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android 13 and older, server times such as the captain draft countdown now show correctly, and starting a starter race after a lost answer opens the running race."
+  },
+  "6185": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Challenges board",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, a refresh no longer undoes a challenge pick or a declined competition invite, and badge and streak celebrations are no longer lost at app launch."
+  },
+  "6186": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Friends tab",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, double-tapping a comment's heart now adds then removes the like, US contacts with a leading 1 match, and a failed direct message offers Try again."
+  },
+  "6187": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, backing out of a loading or failed Coach chat starts a clean new chat, and a sent Coach report no longer returns to the composer."
+  },
+  "6188": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Weight and BMI",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, when weight, height or referral rewards can't be read, the screens keep what was known and show an error with Try again."
+  },
+  "6189": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Onboarding",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, onboarding's character Save works again after the screen restarts mid-save, and a second photo opens after you cancel the photo editor."
+  },
+  "6190": {
+   "include": false
+  },
+  "6191": {
+   "include": false
+  },
+  "6192": {
+   "include": false
+  },
+  "6193": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Friend profile",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, friend profiles and All friends open straight away on what they last loaded and refresh behind it, instead of showing a spinner every time."
+  },
+  "6194": {
+   "include": false
+  },
+  "6195": {
+   "include": true,
+   "area": "Website",
+   "feature": "Sign out",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "In the portal, clicking Sign out shows a \"Signing out…\" message while it waits, and suggests checking your internet connection if it takes a while."
+  },
+  "6197": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo answers plain questions about the week instead of asking for a start date, and keeps more real injuries for 30 days."
+  },
+  "6198": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Friend profile",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "A friend's profile that is private, blocked or deleted now clears right away and says \"This profile isn't visible to you.\" on both apps."
+  },
+  "6200": {
+   "include": false
+  },
+  "6201": {
+   "include": false
+  },
+  "6202": {
+   "include": false
+  },
+  "6203": {
+   "include": false
+  },
+  "6204": {
+   "include": false
+  },
+  "6206": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Onboarding",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, Back on the photo crop returns to profile setup, Back with an unsaved bio keeps your text, and the name step keeps a restored birthday."
+  },
+  "6207": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Results page",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, the results page's Back arrow is white in light and dark themes, and date calendars scroll clear of Cancel and OK in landscape."
+  },
+  "6208": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, a guest with only an unanswered invite now sees it on Compete and can accept or decline, instead of a \"You can't see this competition\" page."
+  },
+  "6210": {
+   "include": false
+  },
+  "6213": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, a guest with only an unanswered invite now sees it on Compete and can accept or decline, instead of a \"You can't see this competition\" page."
+  },
+  "6215": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo shows his own insight cards more often instead of falling back to a generic card."
+  },
+  "6216": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo's insight cards now appear in Spanish, French or German for members using the app in those languages, instead of mostly English."
+  },
+  "6217": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The empty Coach Mo screen on iPhone and Android shows one scrolling row of goal answers and short suggestions with icons that no longer swap."
+  },
+  "6220": {
+   "include": true,
+   "area": "Other",
+   "feature": "Haptic feedback",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, tapping competition cards, tabs, buttons and chips gives a light haptic, and joining a competition gives a second one when the join is answered."
+  },
+  "6222": {
+   "include": false
   }
  }
 }
