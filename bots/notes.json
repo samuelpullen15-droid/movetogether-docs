@@ -1,15 +1,6 @@
 {
  "version": 2,
  "notes": {
-  "4971": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Use the Coach Mo + menu and reply modes",
-   "summary": "Coach Mo's message box gains a + menu with quick starts and a roast switch, and Pro members can pick a default reply mode."
-  },
   "4998": {
    "include": true,
    "area": "Other",
@@ -28,63 +19,6 @@
    "doc_title": "",
    "summary": "On Android, the invite preview has a frosted panel over the cover photo, with the Decline button and info chips styled like iPhone's."
   },
-  "5009": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Streak strip",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Home streak week strip markers, the Challenges heading chevron and the badge art now match iPhone."
-  },
-  "5019": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition details",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the competition info sheet now shows Scoring, Double points and Schedule sections like iPhone, replacing the old Overview, Participants and Format rows."
-  },
-  "5021": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Coach Mo tab's background now extends under the status bar, as on iPhone."
-  },
-  "5022": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Countdowns",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the clock icon in the All Events countdown sits beside the first line of text when it wraps at the largest text size."
-  },
-  "5023": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Profile",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Profile screen now shows Today's Activity first, then a 2×2 Your Stats card, matching iPhone's order."
-  },
-  "5024": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity rings",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Today ring tiles now match iPhone, with a white disc, rounded percentages and a compact steps line."
-  },
-  "5025": {
-   "include": false
-  },
   "5027": {
    "include": true,
    "area": "Challenges and Step Goals",
@@ -93,33 +27,6 @@
    "how_to": true,
    "doc_title": "When a personal challenge finishes",
    "summary": "A personal challenge now finishes for you at your own midnight instead of waiting for the westernmost member's time zone."
-  },
-  "5028": {
-   "include": true,
-   "area": "Challenges and Step Goals",
-   "feature": "Personal challenges",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Personal challenges now show as Completed once your own day ends, instead of Live or Finalizing, on iPhone and Android."
-  },
-  "5029": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition details",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the competition info sheet header now has the same frosted look and glass-style chips and close button as iPhone."
-  },
-  "5030": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the notice banner above the Coach Mo composer wraps its text like iPhone, and the roast chip row and composer spacing are adjusted."
   },
   "5031": {
    "include": true,
@@ -130,45 +37,6 @@
    "doc_title": "",
    "summary": "On Android, the pencil on your Profile cover now opens a glass-style pull-down menu instead of a standard dropdown, like on iPhone."
   },
-  "5032": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Coach Mo message composer's backdrop, menu shadow and glass look now match iPhone."
-  },
-  "5033": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Friend profile",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the friend profile header and Career Record now match iPhone, with the avatar beside the name and a stats grid including gold, silver and bronze."
-  },
-  "5034": {
-   "include": false
-  },
-  "5035": {
-   "include": true,
-   "area": "Other",
-   "feature": "Home invite card",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the snowflake on the Home streak freeze chip and the close button on the invite card now look and size like iPhone's."
-  },
-  "5036": {
-   "include": true,
-   "area": "Challenges and Step Goals",
-   "feature": "Challenges board",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Challenges board now matches iPhone: the leader shows as an abbreviated name, the top bar is simplified and the page spacing is adjusted."
-  },
   "5037": {
    "include": true,
    "area": "Other",
@@ -177,15 +45,6 @@
    "how_to": false,
    "doc_title": "",
    "summary": "On Android, the Home invite card now matches iPhone, with the same icon, a stacked layout at large text sizes, and no ripple when pressed."
-  },
-  "5038": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Dark theme",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the status bar and navigation bar now follow the app's own Light or Dark appearance setting instead of the device's setting."
   },
   "5040": {
    "include": true,
@@ -4489,6 +4348,15 @@
    "doc_title": "",
    "summary": "On iPhone, Home shows \"Couldn't load\" with a Retry button when a section fails to load, and lists Active Competitions directly after the streak card."
   },
+  "5979": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition details",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, competition screens show people's photos instead of initials, and TalkBack reads whether a checkbox row is ticked."
+  },
   "5980": {
    "include": true,
    "area": "Activity and trackers",
@@ -5259,6 +5127,15 @@
    "doc_title": "",
    "summary": "On iPhone, a friend's profile shows a \"Couldn't refresh just now\" note when pull to refresh fails, and a failed Remove or Block shows a simpler \"Try again in a moment\" message."
   },
+  "6154": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Advent calendar",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On the last day of the Advent calendar, the finished card and related messages no longer promise a next door or tomorrow."
+  },
   "6156": {
    "include": false
   },
@@ -5565,6 +5442,15 @@
    "doc_title": "",
    "summary": "On iPhone, a guest with only an unanswered invite now sees it on Compete and can accept or decline, instead of a \"You can't see this competition\" page."
   },
+  "6214": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Results page",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, the results screens show one Back arrow instead of two."
+  },
   "6215": {
    "include": true,
    "area": "Coach Mo",
@@ -5592,6 +5478,24 @@
    "doc_title": "",
    "summary": "The empty Coach Mo screen on iPhone and Android shows one scrolling row of goal answers and short suggestions with icons that no longer swap."
   },
+  "6218": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Friend profile",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "View a friend's badge details",
+   "summary": "On iPhone, tapping an award on someone else's profile opens a read-only badge detail sheet."
+  },
+  "6219": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Friend profile",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "View a friend's badge details",
+   "summary": "On Android, tapping an award on someone else's profile opens a read-only badge detail sheet."
+  },
   "6220": {
    "include": true,
    "area": "Other",
@@ -5601,8 +5505,455 @@
    "doc_title": "",
    "summary": "On Android, tapping competition cards, tabs, buttons and chips gives a light haptic, and joining a competition gives a second one when the join is answered."
   },
+  "6221": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, competition cards, the Compete tab, Discover, events, the tab bar and Home now give a light haptic tap, and joins and accepts give a haptic answer."
+  },
   "6222": {
    "include": false
+  },
+  "6223": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Create competition",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, creating a competition and the starter race now give haptic feedback on every control, and a second one when the AI cover, a refused photo or a starter race answers."
+  },
+  "6224": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "held_for": "MoveTogether Wrapped"
+  },
+  "6225": {
+   "include": true,
+   "area": "Other",
+   "feature": "Onboarding",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, onboarding and sign-in now give haptic feedback on taps, a second one when something fails, and the heaviest one when your league is revealed."
+  },
+  "6226": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, the competition detail screens give haptic feedback for presses, choices, answers and wins."
+  },
+  "6227": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition details",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, the competition detail screen now gives haptic feedback on taps, and a second one when a join, team lock, draft start or pick succeeds or fails."
+  },
+  "6228": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, Friends, the Social feed, comments, Chats, communities and the Updates feed now give haptic feedback on taps and when a request succeeds or fails."
+  },
+  "6229": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, Move Bingo, Last One Standing, pacts and invitations now give haptic feedback on taps, and a second one when a play, pact, invitation or join succeeds or fails."
+  },
+  "6230": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, Coach Mo's screens now give a light haptic on taps, and a second one when a send, rating, rename, plan or other request is refused."
+  },
+  "6231": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, Settings, your profile, phone verification and the profile editors now give haptic feedback on taps and choices, and a buzz when a change fails."
+  },
+  "6232": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, Home and the challenges screens now give haptic feedback on taps, pulls to refresh and server answers, and a celebration when all three rings close or a challenge finishes."
+  },
+  "6234": {
+   "include": true,
+   "area": "Other",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, support chat, Mo's Lab, the screen share banner and the feature idea sheet now give haptic feedback on taps, and a second one when something fails or a check finishes."
+  },
+  "6235": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo's empty screen now offers \"Roast me\" as a fourth suggestion, and the space held while suggestions load no longer makes things above it move."
+  },
+  "6236": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Streak strip",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "A missed day now shows as frozen, and your freeze count drops, when a held streak freeze will cover it, instead of showing an X until your next workout."
+  },
+  "6237": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Holiday effects",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, New Year fireworks on Home cross the full width, and lights spell Happy New Year over the greeting, once per app open."
+  },
+  "6238": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, Activity, health, badges, leaderboards, workouts and rivalries now give haptic feedback on taps, and a strong one when you earn a new badge or streak milestone."
+  },
+  "6239": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo now knows how many streak freezes you have left and whether your streak is safe, instead of wrongly saying you have none."
+  },
+  "6240": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, taps, choices and answers inside a competition now give haptic feedback."
+  },
+  "6241": {
+   "include": true,
+   "area": "Other",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, taps and choices on Home cards, challenges, Activity and Profile now give haptic feedback."
+  },
+  "6242": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo, Mo's Lab and the Morning Brief give haptic feedback on iPhone."
+  },
+  "6243": {
+   "include": true,
+   "area": "Other",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Full-width call-to-action buttons give a light tap, and onboarding gives haptic feedback throughout, on iPhone."
+  },
+  "6244": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Daily Breakdown",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "In levelled competitions, the Daily Breakdown day card shows a percent instead of points, and on iPhone its Move and Exercise rings now use your own goals like Home."
+  },
+  "6245": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Step Goals",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On the Step Goal card in Discover, joining no longer puts a shadow on the JOINED text, and the art now reaches the bottom edge."
+  },
+  "6246": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, pressing Join on an event card on Home now gives a haptic tap straight away, and an old refusal no longer buzzes again on a new pick on the challenges board."
+  },
+  "6247": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Round recap card",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "In competitions scored against your own pace, the recap, share card and taunt list show percentages instead of points."
+  },
+  "6248": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition details",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, if your pace locks while the pace panel is open, tapping a harder pace now asks \"Move up\" first instead of changing your pace straight away."
+  },
+  "6249": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Tapping the \"Roast me\" suggestion now always gets a roast from Coach Mo, and it is not offered to members who are sick, injured, resting or have suddenly stopped."
+  },
+  "6251": {
+   "include": false
+  },
+  "6252": {
+   "include": false
+  },
+  "6253": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, opening a won Move Bingo game or claiming the top referral reward now plays one haptic instead of two."
+  },
+  "6256": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, Privacy settings and Challenge settings buzz when a change does not save, and nothing buzzes after you close a screen."
+  },
+  "6257": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, joining a community or a competition by code gives a second haptic when the join lands."
+  },
+  "6258": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Step Goals",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Step Goal card in Discover no longer shows an empty progress bar until you have made progress."
+  },
+  "6259": {
+   "include": false
+  },
+  "6260": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Limited-time events",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "A seasonal event with no notification texts of its own no longer sends morning or evening notifications borrowed from other events."
+  },
+  "6261": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Holiday effects",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, New Year fireworks on Home cross the full width, and lights spell \"HAPPY NEW YEAR\" over the greeting, at most once each time you open the app."
+  },
+  "6262": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Friends, comments, cheers, leaderboards, rivals and friend profiles give haptic feedback on iPhone."
+  },
+  "6263": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Pacts, Move Bingo, Last One Standing and the recap story give haptic feedback on iPhone."
+  },
+  "6264": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, chats, communities, the Updates feed and the Home poll now give haptic feedback."
+  },
+  "6265": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Pace picker",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Join and pace picker wording now explains Easy starts and pace based on your last 28 days, and Cabin Fever text is translated into Spanish, French and German."
+  },
+  "6266": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Settings, personal details, privacy, subscription, help and What's New screens give haptic feedback on iPhone."
+  },
+  "6268": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Coach Mo's settings, data sources, the activity report and a friend's profile now give haptic feedback."
+  },
+  "6269": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Roast level",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, Roast Mode stays on after restarting the app, and earned badges show a coloured disc instead of a lock when their art fails to load."
+  },
+  "6270": {
+   "include": true,
+   "area": "Other",
+   "feature": "Haptic feedback",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "held_for": "MoveTogether Wrapped"
+  },
+  "6272": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Limited-time events",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Resolution Rally now sends its own morning and evening notification texts."
+  },
+  "6273": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Badges",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, badge tiles on profiles show the earned disc when badge art fails to load, and the lock on locked badges is easier to see."
+  },
+  "6274": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Limited-time events",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "When two of your events end on the same day, their morning and evening event notifications now take turns instead of always coming from the same event."
+  },
+  "6275": {
+   "include": false
+  },
+  "6276": {
+   "include": false
+  },
+  "6277": {
+   "include": true,
+   "area": "Other",
+   "feature": "Countdowns",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, countdown numbers no longer split across two lines, and the countdown picks a layout that fits larger text sizes."
+  },
+  "6282": {
+   "include": true,
+   "area": "Other",
+   "feature": "Onboarding",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, text and buttons on the blue onboarding pages, including the Time to Move page, are easier to read."
+  },
+  "6284": {
+   "include": false
+  },
+  "6285": {
+   "include": false
+  },
+  "6286": {
+   "include": false
+  },
+  "6289": {
+   "include": true,
+   "area": "Other",
+   "feature": "Countdowns",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone and Android, the countdown no longer shows colons between its numbers, and on iPhone the spacing grows with text size so large numbers don't run together."
   }
  }
 }
