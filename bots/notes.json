@@ -1,288 +1,6 @@
 {
  "version": 2,
  "notes": {
-  "4998": {
-   "include": true,
-   "area": "Other",
-   "feature": "Navigation bar",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the bottom tab bar is now a floating glass bar with the plus button as its own circle beside it, like on iPhone."
-  },
-  "5007": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition invites",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the invite preview has a frosted panel over the cover photo, with the Decline button and info chips styled like iPhone's."
-  },
-  "5027": {
-   "include": true,
-   "area": "Challenges and Step Goals",
-   "feature": "Personal challenges",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "When a personal challenge finishes",
-   "summary": "A personal challenge now finishes for you at your own midnight instead of waiting for the westernmost member's time zone."
-  },
-  "5031": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Cover menu",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the pencil on your Profile cover now opens a glass-style pull-down menu instead of a standard dropdown, like on iPhone."
-  },
-  "5037": {
-   "include": true,
-   "area": "Other",
-   "feature": "Home invite card",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Home invite card now matches iPhone, with the same icon, a stacked layout at large text sizes, and no ripple when pressed."
-  },
-  "5040": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, Coach Mo errors appear as a card at the end of the chat, and both apps use the same wording after a failed delete."
-  },
-  "5041": {
-   "include": false
-  },
-  "5042": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity sync",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "When a sync is missing a tracker's workout calories, your stored Move for the day is no longer lowered."
-  },
-  "5043": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Friend profile",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, a friend's profile shows Today's Activity and Current Form in the same style as iPhone, and Active days now counts the last 7 days."
-  },
-  "5044": {
-   "include": true,
-   "area": "Other",
-   "feature": "Android look",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, standard cards without a backdrop now use the same translucent material look as iPhone instead of a solid colour."
-  },
-  "5045": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, Coach Mo's temporary plan card is redrawn, and a plan not confirmed in time shows \"Proposal expired\" with no buttons."
-  },
-  "5046": {
-   "include": true,
-   "area": "Other",
-   "feature": "Bottom sheets",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, sheets such as comments, team members and join by code now float at a partial height and go edge to edge when expanded, like on iPhone."
-  },
-  "5047": {
-   "include": false
-  },
-  "5048": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "When a Coach Mo action that failed succeeds on retry, its error card now disappears, on iPhone and Android."
-  },
-  "5049": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Android look",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Add button on contact matches during onboarding is now a capsule in the app's accent colour with white text, as on iPhone."
-  },
-  "5050": {
-   "include": true,
-   "area": "Other",
-   "feature": "Dark theme",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android in dark mode, the toolbar buttons on competition details and Profile get a translucent glass look like iPhone's."
-  },
-  "5051": {
-   "include": true,
-   "area": "Other",
-   "feature": "Android look",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, Home shows your Movecoins balance and avatar in a floating glass bar at the top, and Compete's top buttons get the same glass look."
-  },
-  "5052": {
-   "include": false
-  },
-  "5053": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the close button in Coach settings is now drawn in the app's accent colour, as on iPhone."
-  },
-  "5054": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, Coach Mo's \"Preparing your response…\" line now clears once a reply has finished."
-  },
-  "5055": {
-   "include": true,
-   "area": "Other",
-   "feature": "Bottom sheets",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the drag handle on sheets now offers Dismiss, Expand and Collapse actions for TalkBack users."
-  },
-  "5056": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Friends tab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Social search bar, load-error strip, contacts card and chat-row trophy are reshaped to match iPhone."
-  },
-  "5057": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Updates reactions",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "React to an announcement in Updates",
-   "summary": "On Android, you can long-press an announcement in Updates to pick a reaction from a sheet, and tap a reaction count to toggle it."
-  },
-  "5058": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Mo's Lab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Mo's Lab \"Investigate activity\" button on Home now appears only when a tracker is feeding the rings, as on iPhone."
-  },
-  "5059": {
-   "include": true,
-   "area": "Other",
-   "feature": "Quick actions",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the + menu now blurs the whole screen behind it, as on iPhone, and its labels, some icons and dark-mode circles match iPhone."
-  },
-  "5060": {
-   "include": false
-  },
-  "5062": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Mo's Lab icon on Home shows two test tubes and the free Coach Mo message badge is round, matching iPhone."
-  },
-  "5063": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition details",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the chat icon in a competition's toolbar is the same size as on iPhone, and the toolbar icons use the accent colour."
-  },
-  "5064": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the first-run Coach Mo intro now opens as a sheet over the chat, with a Skip button in the corner, as on iPhone."
-  },
-  "5066": {
-   "include": true,
-   "area": "Other",
-   "feature": "App banner",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Support replied banner sits on the tab bar's glass just above the bar, with the two-bubble icon, rounder corners and a soft shadow, matching iPhone."
-  },
-  "5067": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition details",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Communicate and More menus on a competition screen open over the toolbar, with accent-coloured icons and regular-weight labels."
-  },
-  "5068": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The Coach Mo message-limit sheet is now as tall as its text, and the close button sits clear of the heading, on iPhone and Android."
-  },
-  "5070": {
-   "include": false
-  },
-  "5071": {
-   "include": false
-  },
-  "5072": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Advent calendar",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The 25 Days of Christmas calendar now shows your saved calendar as soon as you open it, with a loading layout instead of a spinner on first open."
-  },
-  "5073": {
-   "include": false
-  },
   "5074": {
    "include": true,
    "area": "Social and chat",
@@ -5928,6 +5646,9 @@
    "doc_title": "",
    "summary": "On iPhone, countdown numbers no longer split across two lines, and the countdown picks a layout that fits larger text sizes."
   },
+  "6278": {
+   "include": false
+  },
   "6282": {
    "include": true,
    "area": "Other",
@@ -5946,6 +5667,24 @@
   "6286": {
    "include": false
   },
+  "6287": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Team up",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone and Android, Team up cards no longer show today's numbers on the day picked, open invites appear on Home, and shares show profile photos."
+  },
+  "6288": {
+   "include": true,
+   "area": "Other",
+   "feature": "Navigation bar",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, tapping the current tab again returns to its first screen or scrolls to the top. On Android, Social's All chats also goes back to the Feed."
+  },
   "6289": {
    "include": true,
    "area": "Other",
@@ -5954,6 +5693,221 @@
    "how_to": false,
    "doc_title": "",
    "summary": "On iPhone and Android, the countdown no longer shows colons between its numbers, and on iPhone the spacing grows with text size so large numbers don't run together."
+  },
+  "6290": {
+   "include": false
+  },
+  "6291": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Settings",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android 13 and newer, Settings > Language now opens the system language page, which lists English, German, Spanish and French."
+  },
+  "6292": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Create competition",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "When a competition name is not allowed, the app now shows the reason instead of a generic error message."
+  },
+  "6293": {
+   "include": false
+  },
+  "6295": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Quick actions",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Sync activity, invite friends and send messages",
+   "summary": "On iPhone, a Sync activity button appears on Home once a tracker is connected, and the Social tab gets Invite friends and New message buttons."
+  },
+  "6297": {
+   "include": false
+  },
+  "6298": {
+   "include": false
+  },
+  "6299": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Navigation bar",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Profile becomes a tab in the bottom bar, an Ask Mo button sits above it, and the + menu is removed."
+  },
+  "6301": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Quick actions",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Sync activity, invite friends and send messages",
+   "summary": "On Android, Home gets a Sync button once a tracker is connected, Social gets Invite friends and New message, and Profile and Settings show the unread support count."
+  },
+  "6303": {
+   "include": true,
+   "area": "Other",
+   "feature": "Discover",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Search with Discover",
+   "summary": "On iPhone, Discover becomes the fifth tab with a search field, six chips and things to browse until you type."
+  },
+  "6306": {
+   "include": true,
+   "area": "Other",
+   "feature": "Navigation bar",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Ask Coach Mo from the Ask Mo button",
+   "summary": "On Android, the bar now has Home, Compete, Social and Profile, and Coach Mo opens from a floating Ask Mo button above it; the + menu is gone."
+  },
+  "6307": {
+   "include": false
+  },
+  "6308": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Settings",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, every install now includes English, German, Spanish and French, so choosing a language in Settings changes the app's language."
+  },
+  "6309": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Activity rings",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Active Energy typed into Health by hand is no longer counted toward Move."
+  },
+  "6311": {
+   "include": false
+  },
+  "6312": {
+   "include": true,
+   "area": "Other",
+   "feature": "Discover",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Search with Discover",
+   "summary": "On Android, Discover becomes the fifth tab with a search bar, six chips (All, People, Competitions, Events, Challenges, Communities) and sections to browse before typing."
+  },
+  "6314": {
+   "include": false
+  },
+  "6317": {
+   "include": false
+  },
+  "6318": {
+   "include": false
+  },
+  "6320": {
+   "include": false
+  },
+  "6321": {
+   "include": false
+  },
+  "6322": {
+   "include": false
+  },
+  "6323": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Compete tab",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, swiping back from a member's profile in Compete no longer ends on the empty Pick a competition screen."
+  },
+  "6324": {
+   "include": false
+  },
+  "6325": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Home screen",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Home no longer shows the Investigate activity button on iPhone and Android; the activity check is still reachable from Help, Coach Mo's Check my sync and Data Sources."
+  },
+  "6326": {
+   "include": true,
+   "area": "Other",
+   "feature": "Navigation bar",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The tab bar order on iPhone and Android is now Home, Social, Compete, Profile, Discover."
+  },
+  "6327": {
+   "include": true,
+   "area": "Other",
+   "feature": "Discover",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, content scrolling under the Discover search field and chips now blurs away behind them instead of being cut off by a straight line."
+  },
+  "6331": {
+   "include": false
+  },
+  "6332": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Tell Coach Mo you are sick or injured",
+   "summary": "When you tell Coach Mo you are sick, activity pressure pushes stop for 7 days and other pushes use a clean tone; more illness and foot injury wordings are recognised."
+  },
+  "6333": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "MoveTogether Wrapped",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": ""
+  },
+  "6334": {
+   "include": false
+  },
+  "6336": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo chat uses less processing on each message, so chats are less likely to be cut off for taking too long, including messages with curly apostrophes or emoji."
+  },
+  "6339": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Weekly recap",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Members whose Move or Exercise ring averages 1,000% or more for the week now get their weekly Mo report instead of none."
+  },
+  "6340": {
+   "include": true,
+   "area": "Website",
+   "feature": "Portal dashboard",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The weekly report on the website no longer labels ring percentages as calories, minutes or steps, and now shows average daily steps worked out from total steps."
   }
  }
 }
