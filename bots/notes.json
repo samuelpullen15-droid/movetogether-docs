@@ -1,146 +1,11 @@
 {
  "version": 2,
  "notes": {
-  "5074": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Friend profile",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the back button and the more menu on a friend's profile stay pinned at the top while the page scrolls."
-  },
-  "5076": {
-   "include": false
-  },
-  "5077": {
-   "include": false
-  },
-  "5078": {
-   "include": false
-  },
-  "5079": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition details",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Communicate and More menus in competition details now open as glass pull-down menus like on iPhone."
-  },
   "5080": {
-   "include": false
-  },
-  "5082": {
-   "include": false
-  },
-  "5083": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Countdowns",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The start countdown on All Events now reads 'Starts in N days' when an event is a day or more away, instead of days, hours and minutes."
-  },
-  "5084": {
-   "include": true,
-   "area": "Other",
-   "feature": "Quick actions",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The plus button in the tab bar now opens quick actions in a standard system popover or menu instead of a blurred overlay."
-  },
-  "5085": {
    "include": false
   },
   "5086": {
    "include": false
-  },
-  "5087": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity rings",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The source line under the Home rings card now sits close beneath the card like a footer, on iPhone and Android."
-  },
-  "5088": {
-   "include": false
-  },
-  "5089": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, Coach drawer rows are spaced like on iPhone, and the voice offer sheet now dims the toolbar glass."
-  },
-  "5090": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Settings pickers",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Units, roast intensity and the day and activity choices in Mo's Lab now use standard menu pickers, and the units setting no longer opens a separate screen."
-  },
-  "5091": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Segmented controls",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The competition pace control and the chat filter become segmented pickers, and reactions on Updates posts open in a standard system popover."
-  },
-  "5092": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the Coach chat drawer is now a standard list with built-in search and a New conversation button in the toolbar."
-  },
-  "5093": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "In Coach, the reply mode and plus menus become native menus on iPhone and Android, and on Android the composer now floats over the conversation."
-  },
-  "5095": {
-   "include": true,
-   "area": "Website",
-   "feature": "App banner",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "iPhone Safari now shows an Open or Get banner for the MoveTogether app at the top of the public marketing pages."
-  },
-  "5096": {
-   "include": true,
-   "area": "Other",
-   "feature": "What's New",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "What's New now shows Goat Mo hero art at the top of releases and pictures beside some entries, on iPhone and Android."
-  },
-  "5097": {
-   "include": true,
-   "area": "Other",
-   "feature": "Badges",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Earn new badges",
-   "summary": "25 new badges arrive in six families: lifetime steps, ring days, ring streaks, invites, challenges finished and joining early."
   },
   "5098": {
    "include": true,
@@ -151,24 +16,6 @@
    "doc_title": "Check your badge progress",
    "summary": "The Badges screen shows an \"N of M unlocked\" header, progress on locked badges, a Yours / All players switch, and a new Activity group for steps and ring badges."
   },
-  "5099": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Compete tab",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The Compete tab now ends with a carousel of App Store reviews and a Write a review link, on iPhone and Android."
-  },
-  "5100": {
-   "include": true,
-   "area": "Other",
-   "feature": "Badges",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The Full Crew, Half a Year of Rings and A Year of Rings badges have new artwork."
-  },
   "5101": {
    "include": true,
    "area": "Other",
@@ -177,42 +24,6 @@
    "how_to": true,
    "doc_title": "Vote in a community poll",
    "summary": "A poll from the MoveTogether team can appear on Home above the Challenges board, where members vote once, can change their vote until it closes, and can add comments."
-  },
-  "5102": {
-   "include": true,
-   "area": "Challenges and Step Goals",
-   "feature": "Official challenges",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Join an official challenge",
-   "summary": "Free official challenges are always open to join in Discover, in four formats with their own carousels and completion badges, and you can spectate once a run starts."
-  },
-  "5103": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity rings",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The warning line under the Home rings no longer ends with a test-tube icon, and tapping it still opens Mo's Lab."
-  },
-  "5104": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Default reply mode row in Coach settings now shows the mode's symbol next to its name."
-  },
-  "5106": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Coach settings now shows a line under Default reply mode saying Deep replies use about twice as much of your weekly limit."
   },
   "5107": {
    "include": false
@@ -5876,8 +5687,7 @@
    "area": "Seasonal events",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false,
-   "doc_title": ""
+   "how_to": false
   },
   "6334": {
    "include": false
@@ -5890,6 +5700,15 @@
    "how_to": false,
    "doc_title": "",
    "summary": "Coach Mo chat uses less processing on each message, so chats are less likely to be cut off for taking too long, including messages with curly apostrophes or emoji."
+  },
+  "6337": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Pacts",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "See which days count in your pact",
+   "summary": "Signing a pact on one of its days now counts that day, and your pact shows a first-week note listing which days count."
   },
   "6339": {
    "include": true,
@@ -5908,6 +5727,339 @@
    "how_to": false,
    "doc_title": "",
    "summary": "The weekly report on the website no longer labels ring percentages as calories, minutes or steps, and now shows average daily steps worked out from total steps."
+  },
+  "6342": {
+   "include": false
+  },
+  "6343": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Today challenge",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Discover's Today's Step Goal card now appears right away with the rest of the page instead of showing empty beside the events."
+  },
+  "6345": {
+   "include": false
+  },
+  "6346": {
+   "include": false
+  },
+  "6347": {
+   "include": false
+  },
+  "6348": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Hosts can now invite back someone who left a private competition, and that person gets the invite and a notification like a first-time invite."
+  },
+  "6349": {
+   "include": false
+  },
+  "6350": {
+   "include": false
+  },
+  "6354": {
+   "include": true,
+   "area": "Other",
+   "feature": "Discover",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, closing Discover's search no longer moves the page down when the title comes back."
+  },
+  "6355": {
+   "include": false
+  },
+  "6357": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "In the Coach Mo sheet the greeting stays still when the keyboard moves, and the suggestion chips above the text box are removed, on iPhone and Android."
+  },
+  "6359": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Leaderboard",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, tapping your own leaderboard row now opens \"My activity looks wrong\" next to your row instead of far above it."
+  },
+  "6360": {
+   "include": false
+  },
+  "6361": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Profile header",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Profile header has a new mirrored layout on iPhone and Android, on your own profile and on friends' profiles."
+  },
+  "6364": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition notifications",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, tapping a competition chat notification now opens that competition's chat, not just the competition page."
+  },
+  "6365": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Pacts",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Opening another member's pact shows a readable sheet with what they signed, their days, how many they kept this week, and a full-width View profile button."
+  },
+  "6366": {
+   "include": false
+  },
+  "6367": {
+   "include": false
+  },
+  "6369": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo answers what you said first, only says he did something when he did, and no longer jokes about body, weight, looks or food."
+  },
+  "6370": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Ask Coach Mo to remove a saved note or end a plan",
+   "summary": "Coach Mo removes or corrects his saved notes about you, and ends temporary plans, when you tell him so in chat."
+  },
+  "6371": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Every ordinary Coach Mo reply now has a step you can tap to see what Mo looked at and noticed in your own numbers."
+  },
+  "6372": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo now recognises joint pain, injury and illness said in Spanish, French and German, as he already does in English."
+  },
+  "6373": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo now answers in the units you picked in Settings, miles or km and lb or kg."
+  },
+  "6374": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Messages in the Coach Mo chat now scroll softly under the header instead of stopping at a hard line, on iPhone and Android."
+  },
+  "6375": {
+   "include": false
+  },
+  "6376": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo says when a note is still saved after you ask him to stop mentioning it, and no longer nudges you to move when you talk about something else."
+  },
+  "6378": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Roast level",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo no longer offers a roast when you say you skip meals or hate your body, and replies with care instead."
+  },
+  "6379": {
+   "include": false
+  },
+  "6380": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Challenges board",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, each active challenge card shows today's progress on its bar, such as \"3,412 of 5,000 steps today\", with the day count underneath."
+  },
+  "6381": {
+   "include": true,
+   "area": "Other",
+   "feature": "What's New",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, a one-time page in What's New after updating to 2.5.0 shows where Mo, Profile, Discover and the + actions went in the new tab bar."
+  },
+  "6382": {
+   "include": true,
+   "area": "Other",
+   "feature": "What's New",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, a one-time page in What's New after updating to 2.5.0 shows where Mo, Profile, Discover and the + actions went in the new tab bar."
+  },
+  "6383": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Compete tab",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "A community goal you have joined now appears in Now competing on the Compete tab, showing its shared total and when it ends."
+  },
+  "6384": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo now gives the emergency reply to French calls for help such as \"I can't breathe, come and help\"."
+  },
+  "6385": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo now quotes the correct night's sleep, listing each night separately so last night's sleep is never mixed up with an earlier one."
+  },
+  "6386": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone and Android, Coach Mo's replies and your messages use slightly smaller text, and replies run the full width, so more fits on each line."
+  },
+  "6387": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Profile",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "A day covered by a streak freeze now shows as covered instead of missed on the Profile tab on iPhone, matching Home."
+  },
+  "6388": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo now gets a recovery read worked out from your own sleep and training numbers, so he can tell when to say ease off."
+  },
+  "6389": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Challenges board",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, each active challenge card shows today's progress on its bar, such as \"3,412 of 5,000 steps today\", with the day count underneath."
+  },
+  "6390": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo gives longer answers to status and everyday questions, in a set shape: a verdict, a few points with your numbers, one plan and one question."
+  },
+  "6391": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, a Pro member who reaches the weekly Coach Mo limit sees the message and keeps an open chat box, with no upgrade button."
+  },
+  "6392": {
+   "include": false
+  },
+  "6393": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Profile",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Profile shows the right account's numbers after you sign out and another member signs in, and no longer stays empty."
+  },
+  "6394": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, bold text in Coach Mo's replies stays bold while the reply types in, instead of flickering to regular weight with stray asterisks."
+  },
+  "6395": {
+   "include": false
+  },
+  "6396": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, Coach Mo's replies appear a word at a time and the chat follows along, so long replies and suggestions stay in view."
+  },
+  "6398": {
+   "include": false
+  },
+  "6401": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo's step shows no figures for more weight-loss and diet questions, and on Android its activity tiles now read \"Active days\" and \"Workouts\", as on iPhone."
   }
  }
 }
