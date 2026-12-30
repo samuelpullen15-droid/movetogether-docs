@@ -1,237 +1,6 @@
 {
  "version": 2,
  "notes": {
-  "5080": {
-   "include": false
-  },
-  "5086": {
-   "include": false
-  },
-  "5098": {
-   "include": true,
-   "area": "Other",
-   "feature": "Badges",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Check your badge progress",
-   "summary": "The Badges screen shows an \"N of M unlocked\" header, progress on locked badges, a Yours / All players switch, and a new Activity group for steps and ring badges."
-  },
-  "5101": {
-   "include": true,
-   "area": "Other",
-   "feature": "Community poll",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Vote in a community poll",
-   "summary": "A poll from the MoveTogether team can appear on Home above the Challenges board, where members vote once, can change their vote until it closes, and can add comments."
-  },
-  "5107": {
-   "include": false
-  },
-  "5108": {
-   "include": false
-  },
-  "5109": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Coach Mo answers scoring and app questions, including how each competition scores and how Movecoins work, based on how the app actually behaves."
-  },
-  "5110": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Limited-time events",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Members who joined a levelled event early with little history get their pace re-checked the day before it starts, and are moved up to a harder pace if their history supports it."
-  },
-  "5111": {
-   "include": false
-  },
-  "5112": {
-   "include": true,
-   "area": "Challenges and Step Goals",
-   "feature": "Today challenge",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Join the Today challenge",
-   "summary": "A new official step challenge starts every day with a step goal that changes by date, open from your midnight to midnight and ranked on the leaderboard."
-  },
-  "5113": {
-   "include": true,
-   "area": "Other",
-   "feature": "Android look",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, wording across the app is updated to match iPhone, and the head-to-head scoring description now lists steps, calories, exercise minutes or sleep."
-  },
-  "5114": {
-   "include": false
-  },
-  "5115": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Leaderboard",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On levelled leaderboards, members who hit the 150% cap every day so far now see their real average, marked \"past 150%\", instead of a flat 150%."
-  },
-  "5116": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition details",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Change a competition's scoring",
-   "summary": "On Android, the competition edit sheet has a scoring section where the host picks the scoring before the start, and it is locked once the competition is running."
-  },
-  "5118": {
-   "include": true,
-   "area": "Other",
-   "feature": "Android look",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Home Workout Streak no longer cuts off \"Today\" at narrow widths and large text, badge names are larger, and the Welcome rings card matches iPhone."
-  },
-  "5119": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition details",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the event info sheet now shows \"WHOOP Strain\" as the scoring name, with a rule saying it needs a connected WHOOP, instead of the raw value."
-  },
-  "5120": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "Limited-time events",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Tapping Join on an event you have already joined now succeeds instead of telling you the join failed."
-  },
-  "5121": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity rings",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Activity screen is rebuilt to match iPhone, with a Today heading, a week strip of mini rings, a rings card and a card for getting sleep data from your watch."
-  },
-  "5122": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Update reactions",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the reaction menu on Updates posts now opens from the reaction bar, or from the card's bottom edge when there are no reactions, instead of the press point."
-  },
-  "5123": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Compete tab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, swiping back in the Compete tab now reliably takes you back to the right screen."
-  },
-  "5127": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Sign out",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone and Android, signing out now clears the previous member's saved settings and dismissed cards, so the next member to sign in on that phone starts fresh."
-  },
-  "5128": {
-   "include": false
-  },
-  "5129": {
-   "include": true,
-   "area": "Other",
-   "feature": "Welcome sheet",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the Welcome sheet no longer clips its card at large text sizes, and Your Stats now reads as Loading to VoiceOver."
-  },
-  "5130": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Countdowns",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Countdowns for competitions, events and challenges now show hours and minutes, like \"1h 51m\" or \"1d 2h\", instead of rounding down to whole hours or days."
-  },
-  "5132": {
-   "include": true,
-   "area": "Challenges and Step Goals",
-   "feature": "Today challenge",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Join the Today challenge",
-   "summary": "Discover has a Today card with a new step goal every day, joinable until your midnight, plus yesterday's result and a daily leaderboard."
-  },
-  "5133": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Roast level now shows your latest saved setting; on Android the Coach tab shows animated dots while preparing, keeps the composer above the keyboard and opens settings as sheets."
-  },
-  "5134": {
-   "include": true,
-   "area": "Other",
-   "feature": "Dark theme",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the system navigation bar now follows the app's light or dark appearance instead of the device's, so it matches the page above it."
-  },
-  "5135": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Coach Mo now only tells you your activity reminders are paused, or not paused, when your notes show it."
-  },
-  "5136": {
-   "include": false
-  },
-  "5137": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity sync",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Understand which workouts count toward Exercise",
-   "summary": "Workouts of 12 hours or more, such as timers left running, no longer count toward your exercise minutes."
-  },
-  "5138": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity sync",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Understand which workouts count toward Exercise",
-   "summary": "On iPhone, workouts of 12 hours or more from other devices no longer add Exercise or Move minutes, including on days you also wear an Apple Watch."
-  },
   "5156": {
    "include": false
   },
@@ -5295,6 +5064,15 @@
    "doc_title": "",
    "summary": "On Android, opening a won Move Bingo game or claiming the top referral reward now plays one haptic instead of two."
   },
+  "6255": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Pace picker",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "How automatic pace move-ups work",
+   "summary": "In ranked paced events, going well past your target three days in a row can move you up a pace from the next day, and earlier days keep their scores."
+  },
   "6256": {
    "include": true,
    "area": "Profile, settings and notifications",
@@ -5615,6 +5393,15 @@
   },
   "6314": {
    "include": false
+  },
+  "6315": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Pace picker",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone and Android, How scoring works in ranked paced events now explains that going well past your target three days in a row may move you up a pace."
   },
   "6317": {
    "include": false
@@ -6049,7 +5836,28 @@
    "doc_title": "",
    "summary": "On Android, Coach Mo's replies appear a word at a time and the chat follows along, so long replies and suggestions stay in view."
   },
+  "6397": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo's step list now uses smaller text, and a step opens in a sheet sized to its text on iPhone and Android."
+  },
   "6398": {
+   "include": false
+  },
+  "6399": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Weekly mix",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo's weekly mix now appears on Home under your rings in place of the Workout Streak card; with no mix, you still see the streak card."
+  },
+  "6400": {
    "include": false
   },
   "6401": {
@@ -6060,6 +5868,144 @@
    "how_to": false,
    "doc_title": "",
    "summary": "Coach Mo's step shows no figures for more weight-loss and diet questions, and on Android its activity tiles now read \"Active days\" and \"Workouts\", as on iPhone."
+  },
+  "6402": {
+   "include": false
+  },
+  "6404": {
+   "include": false
+  },
+  "6405": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Coach Mo replies fade in a word at a time and the chat scrolls smoothly with them instead of moving in jerks."
+  },
+  "6407": {
+   "include": true,
+   "area": "Profile, settings and notifications",
+   "feature": "Image Playground",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Create a photo or cover with Image Playground",
+   "summary": "On iPhones with Apple Intelligence, the photo pickers for profile photos, profile backgrounds and competition covers offer Image Playground, which replaces Create with AI on covers."
+  },
+  "6408": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, the Coach Mo chat keeps new lines of a reply in view when the phone's text size is set larger."
+  },
+  "6409": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone and Android, a card and a strip on the message box appear as soon as your last allowed Coach Mo answer finishes, instead of after one more refused message."
+  },
+  "6410": {
+   "include": false
+  },
+  "6411": {
+   "include": false
+  },
+  "6412": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Round recap card",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Competition recaps no longer claim who led or how often the lead changed, and no longer mention the weekend or days of the week."
+  },
+  "6413": {
+   "include": true,
+   "area": "Website",
+   "feature": "Account deletion",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Delete your account or download your data on the website",
+   "summary": "On the website, Download my data, Delete account and Sign out now sit at the bottom of the Subscription page, and the old account page sends you there."
+  },
+  "6419": {
+   "include": true,
+   "area": "Website",
+   "feature": "Website homepage",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The website and the member portal screens get a new, warmer look, and the home page has new copy in English, Spanish, French and German."
+  },
+  "6421": {
+   "include": false
+  },
+  "6422": {
+   "include": false
+  },
+  "6423": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone SE, an opening Coach Mo chat no longer stops with the trial messages card half hidden under the message box."
+  },
+  "6426": {
+   "include": true,
+   "area": "Website",
+   "feature": "Website homepage",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The website adds pages for Last One Standing, Move Bingo and Pacts, and the home page now says ten ways to win instead of eight."
+  },
+  "6427": {
+   "include": false
+  },
+  "6428": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Cover images",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Image Playground for a competition cover now opens empty instead of starting an image from a word you did not type."
+  },
+  "6429": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Weekly mix",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Tapping Ask Mo about your mix now sends the question to Coach Mo, and the mix sheet explains how your weekly mix is built from your last four weeks."
+  },
+  "6430": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Activity sync",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Exercise minutes from an Apple Watch you have renamed now count as your Apple Watch instead of only the minutes from a second watch."
+  },
+  "6431": {
+   "include": true,
+   "area": "Website",
+   "feature": "Website homepage",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On desktop, the website home page hero is taller, the board section has more padding, and spacing between sections is more consistent."
   }
  }
 }
