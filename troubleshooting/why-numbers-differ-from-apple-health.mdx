@@ -13,7 +13,7 @@ A difference is usually expected, and it doesn't mean MoveTogether lost your act
 | --- | --- | --- |
 | Steps | A combined total from your phone, watch, and any connected apps | The same combined total without WHOOP or any source you hid, or your tracker's own count when that's higher |
 | Active calories | A combined total from your phone, watch, and any connected apps | One device each day, usually your chosen tracker |
-| Exercise minutes | Can include workouts from other devices and typed-in workouts | Only your tracker's workouts, never typed-in ones |
+| Exercise minutes | Can include workouts from other devices and typed-in workouts | Your tracker's minutes plus other apps' workouts, with overlaps counted once and typed-in ones left out |
 | Steps or workouts typed in by hand | Included | Never counted |
 | Today | Whatever has synced so far | Can show a stand-in until your tracker syncs |
 
@@ -29,7 +29,7 @@ Apple Health and Health Connect already combine the steps from your devices and 
 
 ## One device counts for Move and Exercise
 
-If you wear two trackers on one workout, both record it. Adding them together would count that workout twice and reward owning more devices. So for Move and Exercise on each day, MoveTogether takes the numbers from one device and never adds two together.
+If you wear two trackers on one workout, both record it. Adding them together would count that workout twice and reward owning more devices. So for Move and Exercise on each day, MoveTogether starts from one device. Exercise then adds workouts your other apps recorded, but never counts the same time twice. With an Apple Watch as your tracker, only workouts recorded while it was off are added.
 
 <Tabs>
   <Tab title="iPhone">
@@ -39,12 +39,12 @@ If you wear two trackers on one workout, both record it. Adding them together wo
     2. Otherwise your Apple Watch, if it recorded that metric that day.
     3. Otherwise the one device that recorded the most.
 
-    Each metric is decided on its own, so on one day your calories can come from one device and your Exercise minutes from another. Exercise minutes are the exception: once your tracker records steps that day, only its workouts count, even if it recorded none.
+    Each metric is decided on its own, so on one day your calories can come from one device and your Exercise minutes from another. Exercise minutes are the exception: once your tracker records steps that day, its workouts and your other apps' workouts count, and no other device's all-day minutes do.
 
     Move has two exceptions. On a day your Apple Watch records exercise, Move comes from your Watch, plus workouts other devices recorded while it was off. Without an Apple Watch, Move is the higher of your tracker's active calories and Apple Health's own Move total. See [my numbers don't match my tracker's app](/troubleshooting/why-numbers-differ-from-your-tracker#with-an-apple-watch-move-matches-your-watch).
   </Tab>
   <Tab title="Android">
-    **You picked a tracker:** MoveTogether counts that app's active calories. If it recorded none that day, Move uses Health Connect's combined total instead. Once your tracker records anything that day, Exercise minutes come only from its workouts, even if it recorded none. On a day it recorded nothing, workouts from every app count.
+    **You picked a tracker:** MoveTogether counts that app's active calories. If it recorded none that day, Move uses Health Connect's combined total instead. Once your tracker records anything that day, Exercise minutes come from its workouts and your other apps' workouts, with overlaps counted once. The same is true on a day it recorded nothing.
 
     **You haven't picked one:** MoveTogether uses Health Connect's combined total for the day. When two apps record the same activity, Health Connect's app priority decides which one counts.
 
