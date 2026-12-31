@@ -127,7 +127,8 @@
                   "competitions/group-challenges",
                   "competitions/distance",
                   "competitions/sleep",
-                  "competitions/best-days"
+                  "competitions/best-days",
+                  "competitions/move-bingo"
                 ]
               },
               "getting-started/build-with-mo",
