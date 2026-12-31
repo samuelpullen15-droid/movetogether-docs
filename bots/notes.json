@@ -1,19 +1,6 @@
 {
  "version": 2,
  "notes": {
-  "5156": {
-   "include": false
-  },
-  "5157": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "MoveTogether Wrapped",
-   "trivial": false,
-   "how_to": true
-  },
-  "5158": {
-   "include": false
-  },
   "5162": {
    "include": false
   },
@@ -5959,6 +5946,24 @@
    "doc_title": "",
    "summary": "On iPhone SE, an opening Coach Mo chat no longer stops with the trial messages card half hidden under the message box."
   },
+  "6424": {
+   "include": true,
+   "area": "Website",
+   "feature": "Website homepage",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The website homepage features an official event while it can still be joined, and shows no event section when there isn't one."
+  },
+  "6425": {
+   "include": true,
+   "area": "Website",
+   "feature": "Reviews page",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The website has a new Reviews page, and a proof strip under the homepage hero shows the app's rating and reviews."
+  },
   "6426": {
    "include": true,
    "area": "Website",
@@ -6006,6 +6011,282 @@
    "how_to": false,
    "doc_title": "",
    "summary": "On desktop, the website home page hero is taller, the board section has more padding, and spacing between sections is more consistent."
+  },
+  "6432": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Limited-time events",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The community goal card now animates smoothly to a newer total instead of jumping, on iPhone and Android."
+  },
+  "6433": {
+   "include": false
+  },
+  "6434": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Weekly mix",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, tapping \"Ask Mo about your mix\" while Mo is replying now keeps your question with the mix card, and both open in their own chat."
+  },
+  "6435": {
+   "include": false
+  },
+  "6436": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Data sources",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, Steps and Move now count an Apple Watch correctly even when it has been renamed, including on days with two watches."
+  },
+  "6437": {
+   "include": true,
+   "area": "Website",
+   "feature": "Website homepage",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On the website homepage, the leaderboard card moves back to the low right of the hero photo, clear of the faces."
+  },
+  "6439": {
+   "include": true,
+   "area": "Website",
+   "feature": "Navigation bar",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The website's top bar now changes tint at once when you scroll, so its links stay readable over the photo."
+  },
+  "6440": {
+   "include": true,
+   "area": "Website",
+   "feature": "Competition type picker",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Competitions page on the website now lists four kinds of competition, including Last One Standing and Move Bingo, beside a picture of the app's picker."
+  },
+  "6442": {
+   "include": true,
+   "area": "Website",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Coach Mo page on the website now shows Mo's opening line, the weekly mix and the guided check in Mo's Lab."
+  },
+  "6443": {
+   "include": false
+  },
+  "6444": {
+   "include": false
+  },
+  "6445": {
+   "include": true,
+   "area": "Website",
+   "feature": "Website feature pages",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The website's feature pages now include sections showing workout route maps, Create with AI covers and Step Goals."
+  },
+  "6446": {
+   "include": false
+  },
+  "6447": {
+   "include": true,
+   "area": "Website",
+   "feature": "Challenges board",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Challenges page on the website now shows the redesigned Challenges, with today's deal, the completion moment and a Friends or Everyone view."
+  },
+  "6448": {
+   "include": false
+  },
+  "6449": {
+   "include": false
+  },
+  "6450": {
+   "include": false
+  },
+  "6451": {
+   "include": false
+  },
+  "6453": {
+   "include": false
+  },
+  "6454": {
+   "include": false
+  },
+  "6456": {
+   "include": false
+  },
+  "6457": {
+   "include": false
+  },
+  "6458": {
+   "include": false
+  },
+  "6459": {
+   "include": false
+  },
+  "6460": {
+   "include": false
+  },
+  "6461": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Weekly mix",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo now correctly explains that a weekly mix day counts only workouts recorded by your tracker and synced to the app, not ones typed in by hand."
+  },
+  "6463": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Data sources",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Data Sources note now explains in two short sentences that one device counts at a time so nothing counts twice, and your chosen tracker comes first."
+  },
+  "6464": {
+   "include": false
+  },
+  "6466": {
+   "include": false
+  },
+  "6469": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Official challenges",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "A running official goal's page now names the next goal, and if you have already joined it, shows that you are in with a View event button."
+  },
+  "6470": {
+   "include": false
+  },
+  "6471": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Coach Mo can explain how Move Bingo works, including how power plays are earned and what each of the eight plays does."
+  },
+  "6473": {
+   "include": false
+  },
+  "6476": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Move Bingo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Power plays switch no longer appears when creating a Move Bingo board while power plays are unavailable, on iPhone and Android."
+  },
+  "6477": {
+   "include": true,
+   "area": "Other",
+   "feature": "Home screen",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "held_for": "MoveTogether Wrapped"
+  },
+  "6478": {
+   "include": false
+  },
+  "6479": {
+   "include": false
+  },
+  "6480": {
+   "include": false
+  },
+  "6482": {
+   "include": false
+  },
+  "6483": {
+   "include": false
+  },
+  "6485": {
+   "include": true,
+   "area": "Other",
+   "feature": "Home screen",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Home shows your Movecoins balance from the first moment, and the poll, banners and ad slot ease in instead of pushing the rest of the screen down."
+  },
+  "6487": {
+   "include": false
+  },
+  "6489": {
+   "include": false
+  },
+  "6490": {
+   "include": false
+  },
+  "6491": {
+   "include": true,
+   "area": "Other",
+   "feature": "What's New",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, updating to version 2.5.0 opens a What's New tour of the new tab bar once for members who update."
+  },
+  "6492": {
+   "include": false
+  },
+  "6493": {
+   "include": false
+  },
+  "6496": {
+   "include": false
+  },
+  "6497": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Discover",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Discover now has a single \"Measured by\" menu under Competitions in place of the second row of chips for choosing Steps, Exercise, Workouts or Move."
+  },
+  "6501": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Cover images",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Official goals that are open at the same time now get different cover pictures and colors, so they no longer look alike in Discover."
+  },
+  "6502": {
+   "include": true,
+   "area": "Challenges and Step Goals",
+   "feature": "Official challenges",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone 2.4.2, an upcoming official Move goal now shows its description and badge before you join, not only the cover and countdown."
+  },
+  "6503": {
+   "include": false
   }
  }
 }
