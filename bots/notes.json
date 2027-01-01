@@ -1,307 +1,6 @@
 {
  "version": 2,
  "notes": {
-  "5162": {
-   "include": false
-  },
-  "5163": {
-   "include": false
-  },
-  "5165": {
-   "include": true,
-   "area": "Other",
-   "feature": "Screen transitions",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, toasts, the Coach drawer, Home cards and more fade instead of sliding or moving when Reduce Motion is on."
-  },
-  "5167": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, Coach Mo's chat follows a streaming reply without pulling you back down after you scroll up, and replies fade in as they appear."
-  },
-  "5169": {
-   "include": false
-  },
-  "5170": {
-   "include": false
-  },
-  "5171": {
-   "include": true,
-   "area": "Other",
-   "feature": "MoveTogether Wrapped",
-   "trivial": true,
-   "how_to": false
-  },
-  "5172": {
-   "include": true,
-   "area": "Other",
-   "feature": "Bottom sheets",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, large bottom sheets such as competition info keep rounded bottom corners, as on iPhone."
-  },
-  "5173": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Theme contrast",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The Continue button on the Activity detail sleep-connect card is a darker red, so its white label is easier to read on iPhone and Android."
-  },
-  "5174": {
-   "include": false
-  },
-  "5176": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "League board",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The league 'Resets in' countdown shows hours and minutes under a day, such as 14h 50m, and updates every minute on iPhone and Android."
-  },
-  "5177": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Weekly recap",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, the weekly recap is now tracked per member, so someone signing in on a shared phone no longer misses that week's recap."
-  },
-  "5179": {
-   "include": false
-  },
-  "5182": {
-   "include": false
-  },
-  "5183": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Updates reactions",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, an Updates post with no reactions shows a React chip that opens the reaction picker."
-  },
-  "5184": {
-   "include": false
-  },
-  "5185": {
-   "include": true,
-   "area": "Profile, settings and notifications",
-   "feature": "Badges",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, four family badges now show their icon on the featured badge pill instead of an empty space."
-  },
-  "5186": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "What's New",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The What's New note about Mo remembering now says to open the Mo tab, tap the menu at the top left, then What Mo remembers."
-  },
-  "5187": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Leaderboard",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Switch the leaderboard between All time and Today",
-   "summary": "On Android, the competition leaderboard shows gold, silver and bronze medals, highlights your own row, adds a How scoring works sheet and an All time/Today menu."
-  },
-  "5188": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Compete tab",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, upcoming competition card titles can wrap to five lines at accessibility text sizes."
-  },
-  "5189": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Competition details",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "The competition edit sheet no longer ticks Ring Close for an older scoring type or changes scoring on Save; on Android, scoring info opens above its tile."
-  },
-  "5190": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity charts",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Move, Exercise and Steps charts on the day view show hourly bars from Health Connect instead of a single bar."
-  },
-  "5192": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Leaderboard",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Leaderboards, competition invites, the podium and friend lists now animate on iPhone and Android, with rank changes shaking up the board and answered invites fading out."
-  },
-  "5193": {
-   "include": true,
-   "area": "Other",
-   "feature": "Screen transitions",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, moving between screens, opening sheets and signing in now animate in the same way as on iPhone."
-  },
-  "5194": {
-   "include": true,
-   "area": "Movecoins",
-   "feature": "Movecoins",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Movecoins history shows a 'Feedback reward' row for coins earned from website feedback, instead of a generic Bonus row."
-  },
-  "5197": {
-   "include": true,
-   "area": "Social and chat",
-   "feature": "Chat composer",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, a pasted photo now stays in its own chat composer, and the chat + button scales with your text size."
-  },
-  "5200": {
-   "include": true,
-   "area": "Coach Mo",
-   "feature": "Coach Mo",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Coach Mo and the Morning Brief help page now point to the Mo tab menu, not Settings, for Plans & rest days, Roast intensity and Morning Brief."
-  },
-  "5201": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Leaderboard",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, competition leaderboard rows now match iPhone, with larger avatars, first name and last initial, a streak flame, today's mini rings and points labels."
-  },
-  "5203": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity rings",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Home rings draw in once over 0.7 seconds, the sky crossfades between effects, the pending flame pulses once, and the weather sky animates at 60 fps."
-  },
-  "5204": {
-   "include": true,
-   "area": "Other",
-   "feature": "Celebration animations",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Confetti falls steadily on Android, the badge floats once, the streak hero pops in, and the Advent present wiggles in short bursts about every 6 seconds."
-  },
-  "5207": {
-   "include": true,
-   "area": "Other",
-   "feature": "Loading layout",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone and Android, Home, Compete and Social screens now reserve space while loading, so content no longer jumps when data, images or numbers arrive."
-  },
-  "5208": {
-   "include": true,
-   "area": "Challenges and Step Goals",
-   "feature": "Official challenges",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Join a challenge that starts when enough people join",
-   "summary": "A new free official challenge starts only once enough people have joined; until then joining is a pledge, and if it doesn't fill by the deadline it is cancelled."
-  },
-  "5209": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity sync",
-   "trivial": false,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On iPhone, switching tracker no longer re-scores past days; a day that ended before the switch keeps the tracker it was scored with."
-  },
-  "5210": {
-   "include": true,
-   "area": "Competitions",
-   "feature": "Creator Studio",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "See your hosted challenge stats in Creator Studio",
-   "summary": "A new Creator Studio row in Discover's Community section shows how many challenges you have hosted, how many people joined them and how many are running now."
-  },
-  "5211": {
-   "include": false
-  },
-  "5212": {
-   "include": false
-  },
-  "5213": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity charts",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "On Android, the Move, Exercise and Steps charts now show a progress line beside the title and date labels under the bars that depend on the range."
-  },
-  "5214": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity sync",
-   "trivial": true,
-   "how_to": false,
-   "doc_title": "",
-   "summary": "Overlapping copies of one workout that start either side of midnight are now merged, so they no longer score Distance, Exercise and Move on both days."
-  },
-  "5217": {
-   "include": true,
-   "area": "Movecoins",
-   "feature": "Movecoins",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "When your monthly Movecoins are finalised",
-   "summary": "Each Movecoin month is now final 7 days after it ends, so late changes to activity no longer add coins to a month that has already ended."
-  },
-  "5220": {
-   "include": true,
-   "area": "Activity and trackers",
-   "feature": "Activity sync",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Why an old unsynced day doesn't count toward points",
-   "summary": "Days older than 7 days that were never synced no longer count toward competition points, Movecoins or Challenge Board progress."
-  },
-  "5221": {
-   "include": false
-  },
   "5226": {
    "include": true,
    "area": "Activity and trackers",
@@ -310,18 +9,6 @@
    "how_to": false,
    "doc_title": "",
    "summary": "Overlapping workouts that cross midnight are merged into one only when the later-day workout starts within 30 minutes of the first workout's start."
-  },
-  "5228": {
-   "include": false
-  },
-  "5229": {
-   "include": true,
-   "area": "Website",
-   "feature": "Competition invites",
-   "trivial": false,
-   "how_to": true,
-   "doc_title": "Join a competition with an invite code",
-   "summary": "The invite link page on the website now shows the invite code with a Copy button and explains how to join the competition."
   },
   "5230": {
    "include": true,
@@ -2798,9 +2485,11 @@
   "5845": {
    "include": true,
    "area": "Website",
-   "feature": "MoveTogether Wrapped",
+   "feature": "Website feature pages",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Wrapped page on the website now shows Coach Mo as each of the eight Mover types instead of the cut-paper people."
   },
   "5846": {
    "include": true,
@@ -2924,17 +2613,21 @@
   },
   "5869": {
    "include": true,
-   "area": "Other",
+   "area": "Seasonal events",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, your yellow dot on Wrapped's Community slide is now drawn whole at the edge of the grid, and the faded bottom rows now show fully."
   },
   "5870": {
    "include": true,
-   "area": "Other",
+   "area": "Seasonal events",
    "feature": "MoveTogether Wrapped",
    "trivial": false,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The way into Wrapped on Home and Profile is now one illustrated card with Coach Mo under fireworks, a big 2026, your own line and a Watch it button."
   },
   "5871": {
    "include": true,
@@ -2988,15 +2681,19 @@
    "include": true,
    "area": "Seasonal events",
    "feature": "MoveTogether Wrapped",
-   "trivial": false,
-   "how_to": false
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The Wrapped card on Android Home shows from January 1 like iPhone, and after a health sync both apps read your Wrapped story again."
   },
   "5878": {
    "include": true,
    "area": "Seasonal events",
    "feature": "MoveTogether Wrapped",
    "trivial": false,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Before Wrapped opens, Home can show a \"Coming soon\" Wrapped card with Coach Mo and a big 2026; tapping it does nothing and the X dismisses it."
   },
   "5879": {
    "include": true,
@@ -3011,18 +2708,16 @@
    "include": false
   },
   "5881": {
-   "include": true,
-   "area": "Seasonal events",
-   "feature": "MoveTogether Wrapped",
-   "trivial": false,
-   "how_to": false
+   "include": false
   },
   "5882": {
    "include": true,
    "area": "Seasonal events",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Wrapped share cards now end with the real app icon, the name and the movetogetherfitness.com address, laid out the same on iPhone and Android."
   },
   "5883": {
    "include": false
@@ -3179,6 +2874,15 @@
    "how_to": false,
    "doc_title": "",
    "summary": "At large text sizes, each participant's state in an official goal's standings now sits under their name, so names and step counts stay readable."
+  },
+  "5911": {
+   "include": true,
+   "area": "Seasonal events",
+   "feature": "Event badges",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Push notifications for the January to April 2027 events now show badge names translated into your language instead of in English."
   },
   "5914": {
    "include": false
@@ -4001,10 +3705,12 @@
   },
   "6064": {
    "include": true,
-   "area": "Other",
+   "area": "Seasonal events",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Opening Wrapped after a sync shows your saved summary while it is rebuilt, instead of failing with an error when many members open it at once."
   },
   "6067": {
    "include": false
@@ -4113,10 +3819,12 @@
   },
   "6091": {
    "include": true,
-   "area": "Other",
+   "area": "Challenges and Step Goals",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Wrapped's challenges completed total now counts cards you finished on the Home Challenges board, which were missing before."
   },
   "6092": {
    "include": true,
@@ -4813,12 +4521,12 @@
   },
   "6224": {
    "include": true,
-   "area": "Seasonal events",
+   "area": "Other",
    "feature": "Haptic feedback",
    "trivial": true,
    "how_to": false,
    "doc_title": "",
-   "held_for": "MoveTogether Wrapped"
+   "summary": "On Android, the Advent calendar, Wrapped, the weekly recap share and the tracker survey now give haptic feedback for taps, switches, picks and results."
   },
   "6225": {
    "include": true,
@@ -5178,7 +4886,7 @@
    "trivial": true,
    "how_to": false,
    "doc_title": "",
-   "held_for": "MoveTogether Wrapped"
+   "summary": "On iPhone, Support chat, Movecoins, the paywall, invites, Wrapped and the Advent calendar now give haptic feedback for taps, successes and errors."
   },
   "6272": {
    "include": true,
@@ -5461,7 +5169,9 @@
    "area": "Seasonal events",
    "feature": "MoveTogether Wrapped",
    "trivial": true,
-   "how_to": false
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The \"Coming soon\" Wrapped card no longer flashes on Home at launch after you have watched your Wrapped or removed it from Home."
   },
   "6334": {
    "include": false
@@ -5514,6 +5224,15 @@
    "doc_title": "",
    "summary": "Discover's Today's Step Goal card now appears right away with the rest of the page instead of showing empty beside the events."
   },
+  "6344": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Workout cards",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Why a workout shows as Not counted",
+   "summary": "On Android, workouts the server does not count are marked \"Not counted\", with the reason and a way to ask Mo's Lab, once a start date for the workout rules is set."
+  },
   "6345": {
    "include": false
   },
@@ -5537,6 +5256,15 @@
   },
   "6350": {
    "include": false
+  },
+  "6352": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Workout cards",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "Why a workout shows as Not counted",
+   "summary": "From February 1, 2027, on iPhone, workouts the server does not count are marked \"Not counted\", with the reason and a way to ask Mo's Lab if it was real."
   },
   "6354": {
    "include": true,
@@ -5922,6 +5650,15 @@
    "doc_title": "Delete your account or download your data on the website",
    "summary": "On the website, Download my data, Delete account and Sign out now sit at the bottom of the Subscription page, and the old account page sends you there."
   },
+  "6418": {
+   "include": true,
+   "area": "Activity and trackers",
+   "feature": "Workout route map",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, opening the detail of an outdoor walk, run, hike or ride no longer closes the app."
+  },
   "6419": {
    "include": true,
    "area": "Website",
@@ -6200,12 +5937,12 @@
   },
   "6477": {
    "include": true,
-   "area": "Other",
-   "feature": "Home screen",
+   "area": "Seasonal events",
+   "feature": "MoveTogether Wrapped",
    "trivial": true,
    "how_to": false,
    "doc_title": "",
-   "held_for": "MoveTogether Wrapped"
+   "summary": "The Wrapped card on Home now appears from the first moment Home opens instead of popping in late and pushing everything below it down."
   },
   "6478": {
    "include": false
@@ -6255,6 +5992,9 @@
   "6493": {
    "include": false
   },
+  "6494": {
+   "include": false
+  },
   "6496": {
    "include": false
   },
@@ -6266,6 +6006,18 @@
    "how_to": false,
    "doc_title": "",
    "summary": "Discover now has a single \"Measured by\" menu under Competitions in place of the second row of chips for choosing Steps, Exercise, Workouts or Move."
+  },
+  "6498": {
+   "include": false
+  },
+  "6499": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Weekly mix",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The weekly mix on Home shows Cardio, Strength and Stretch as big coloured lanes with one block per planned day, and Coach Mo appears on the card and in the sheet."
   },
   "6501": {
    "include": true,
@@ -6286,6 +6038,177 @@
    "summary": "On iPhone 2.4.2, an upcoming official Move goal now shows its description and badge before you join, not only the cover and countdown."
   },
   "6503": {
+   "include": false
+  },
+  "6504": {
+   "include": false
+  },
+  "6505": {
+   "include": false
+  },
+  "6506": {
+   "include": false
+  },
+  "6507": {
+   "include": false
+  },
+  "6508": {
+   "include": false
+  },
+  "6510": {
+   "include": false
+  },
+  "6511": {
+   "include": false
+  },
+  "6512": {
+   "include": false
+  },
+  "6513": {
+   "include": false
+  },
+  "6516": {
+   "include": false
+  },
+  "6517": {
+   "include": false
+  },
+  "6518": {
+   "include": false
+  },
+  "6519": {
+   "include": false
+  },
+  "6520": {
+   "include": false
+  },
+  "6521": {
+   "include": false
+  },
+  "6522": {
+   "include": false
+  },
+  "6524": {
+   "include": false
+  },
+  "6525": {
+   "include": false
+  },
+  "6527": {
+   "include": false
+  },
+  "6530": {
+   "include": false
+  },
+  "6531": {
+   "include": true,
+   "area": "Coach Mo",
+   "feature": "Coach Mo",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, the button in Coach Mo's \"Pick a voice\" sheet now shows the voice's name instead of a number."
+  },
+  "6532": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Compete tab",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "The two buttons on the empty Compete card are now the same size, and the Turn on Movecoins screen shows all of its points."
+  },
+  "6533": {
+   "include": false
+  },
+  "6534": {
+   "include": true,
+   "area": "Movecoins",
+   "feature": "Movecoins",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On Android, the Turn on Movecoins screen shows all its points on small phones, with a fade while there is more to scroll."
+  },
+  "6535": {
+   "include": false
+  },
+  "6536": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Competition invites",
+   "trivial": false,
+   "how_to": true,
+   "doc_title": "See who has accepted your competition invite",
+   "summary": "On a competition you host, you now see everyone you invited, with a green check once a friend has joined and a grey clock until then."
+  },
+  "6537": {
+   "include": false
+  },
+  "6538": {
+   "include": false
+  },
+  "6539": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Search",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Searching for people in Add Friends no longer lists an account that can't accept friend requests."
+  },
+  "6540": {
+   "include": false
+  },
+  "6542": {
+   "include": true,
+   "area": "Other",
+   "feature": "Rating prompt",
+   "trivial": false,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Both apps now ask you to rate MoveTogether in the store at good moments, such as after a strong result, a daily streak or an event reward."
+  },
+  "6543": {
+   "include": false
+  },
+  "6544": {
+   "include": true,
+   "area": "Social and chat",
+   "feature": "Updates posts",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "Free accounts can read the MoveTogether Updates posts again instead of seeing \"Couldn't open chat\"."
+  },
+  "6546": {
+   "include": false
+  },
+  "6547": {
+   "include": true,
+   "area": "Website",
+   "feature": "Join page",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On invite pages, Open in App now goes to the app store when the app isn't installed, and a new line tells you to install the app first."
+  },
+  "6548": {
+   "include": false
+  },
+  "6549": {
+   "include": true,
+   "area": "Competitions",
+   "feature": "Pacts",
+   "trivial": true,
+   "how_to": false,
+   "doc_title": "",
+   "summary": "On iPhone, tapping a Coach Mo notification while the Pacts view is open now keeps your pact showing instead of dropping you out of the competition."
+  },
+  "6551": {
+   "include": false
+  },
+  "6552": {
    "include": false
   }
  }
